@@ -1,22 +1,26 @@
 # The QuantAgri Intelligence Weekly  
-## December 05, 2026  
+## December 12, 2026  
 
 ---  
 
-**TEASER**  
-*Cotton – $88.78, 96.8 % of 52‑week high, but NDVI velocity +0.0046/16 days – a stark mismatch between price and satellite signal.*
+**TEASER:**  
+*Soybeans (Iowa) – price **$1,264.25**, down **0.61 %**, yet NDVI velocity **+0.23392 / 16 d**, indicating a clear divergence between satellite‑derived greening momentum and current market pricing.*
 
 ---  
 
 ## Executive Overview  
 
-The front‑month futures market is currently positioned near the upper end of most commodity ranges, with Soybeans trading at **$1,258.0000** (94.7 % of the 52‑week high) and Cotton at **$88.7800** (96.8 % of the 52‑week high). Corn and Wheat are slightly lower, at **$460.0000** (84.7 %) and **$583.0000** (76.0 %) respectively. Sugar sits at **$18.0800** (85.6 % of the 52‑week high).  
+The front‑month soybean contract sits at **$1,264.25** (‑0.61 % today, +0.76 % this week) and is trading at **95.2 % of its 52‑week high**. Despite this near‑high position, the Sentinel‑2‑derived NDVI velocity for the Iowa node is **+0.23392 / 16 days**, a robust positive trend that signals early greening and improving crop conditions. This positive velocity is at odds with the modest price decline, suggesting a potential mispricing: the market has not yet fully absorbed the satellite‑indicated momentum.
 
-Sentinel‑2 NDVI velocity data reveal a mixed picture. While the U.S. corn and soybean basins in Iowa, Illinois, and neighboring states show **positive velocities** (+0.23 to +0.25 /16 days), the velocity is **very low** in Xinjiang cotton (+0.0046 /16 days) and **positive but sluggish** in Mato Grosso soybean (+0.24474 /16 days). The most pronounced divergence is Cotton: the price is near its 52‑week high, yet the NDVI velocity is essentially flat, suggesting that the market is over‑valuing the crop relative to the satellite‑observed greening trend.  
+Corn is down **1.04 %** today and **3.61 %** this week, trading at **78.7 % of its 52‑week high**. The Iowa corn node shows a near‑flat velocity of **+0.003 / 16 days**, implying marginal improvement, yet the price decline indicates a bearish bias that may be over‑reacting to short‑term weather concerns.
 
-In contrast, Soybeans and Corn in the U.S. show a modestly positive velocity that aligns with their high price levels, indicating that the market may be correctly pricing in the early greening momentum. Wheat in Kansas, however, shows a positive velocity (+0.19875 /16 days) but the price is only 76 % of its 52‑week high, hinting at a potential undervaluation relative to the satellite signal.  
+Wheat is down **1.16 %** today and **3.26 %** this week, at **69.7 % of its 52‑week high**. Kansas wheat’s NDVI velocity of **+0.20853 / 16 days** points to healthy grain filling, again at odds with the price trend.
 
-Overall, the market appears to be **mispriced on Cotton** and **potentially undervalued on Wheat**, while Soybeans and Corn are largely in line with the Sentinel‑2 signals.
+Sugar is up **0.69 %** today and **‑0.28 %** this week, at **83.2 % of its 52‑week high**. São Paulo’s NDVI velocity of **+0.21989 / 16 days** (positive and decelerating) confirms robust growth momentum, supporting the current price rally.
+
+Cotton is up **1.20 %** today and **5.31 %** this week, at **100 % of its 52‑week high**. Xinjiang’s NDVI velocity of **+0.17852 / 16 days** indicates vigorous early growth, consistent with the price surge.
+
+Overall, the most pronounced divergence is the soybean Iowa node: a strong positive velocity against a modest price decline. The market appears to be lagging behind the satellite‑derived greening trend, potentially offering a short‑term upside for traders who can capture the momentum before it is fully priced in.
 
 ---  
 
@@ -26,30 +30,30 @@ Overall, the market appears to be **mispriced on Cotton** and **potentially unde
 
 | Contract | Name | Price | Day | Week | 52w Low | 52w High | % of High |
 |----------|------|------:|----:|-----:|--------:|---------:|----------:|
-| ZS=F | Soybeans (CBOT) | $1,258.0000 | -0.32% | -0.24% | $1,023.25 | $1,328.00 | 94.7% |
-| ZC=F | Corn (CBOT) | $460.0000 | +2.22% | +4.43% | $402.00 | $543.00 | 84.7% |
-| ZW=F | Wheat (CBOT) | $583.0000 | +3.83% | +4.01% | $506.25 | $767.00 | 76.0% |
-| SB=F | Sugar #11 (ICE) | $18.0800 | -0.39% | -3.21% | $13.31 | $21.13 | 85.6% |
-| CT=F | Cotton #2 (ICE) | $88.7800 | +2.62% | +8.32% | $61.06 | $91.70 | 96.8% |
-| ZL=F | Soybean Oil (CBOT) | $59.2700 | -0.84% | +1.40% | $47.90 | $79.09 | 74.9% |
-| ZM=F | Soybean Meal (CBOT) | $349.8000 | -2.29% | -4.06% | $286.40 | $376.10 | 93.0% |
-| KE=F | KC HRW Wheat (CBOT) | $625.2500 | +1.63% | +4.30% | $498.75 | $827.75 | 75.5% |
+| ZS=F | Soybeans (CBOT) | $1,264.2500 | -0.61% | +0.76% | $1,023.25 | $1,328.00 | 95.2% |
+| ZC=F | Corn (CBOT) | $427.2500 | -1.04% | -3.61% | $402.00 | $543.00 | 78.7% |
+| ZW=F | Wheat (CBOT) | $534.7500 | -1.16% | -3.26% | $506.25 | $767.00 | 69.7% |
+| SB=F | Sugar #11 (ICE) | $17.5700 | +0.69% | -0.28% | $13.31 | $21.13 | 83.2% |
+| CT=F | Cotton #2 (ICE) | $92.3900 | +1.20% | +5.31% | $61.06 | $92.39 | 100.0% |
+| ZL=F | Soybean Oil (CBOT) | $56.5200 | -2.80% | -1.40% | $47.90 | $79.09 | 71.5% |
+| ZM=F | Soybean Meal (CBOT) | $351.3000 | +0.03% | -2.36% | $286.40 | $376.10 | 93.4% |
+| KE=F | KC HRW Wheat (CBOT) | $587.2500 | -2.04% | -3.93% | $498.75 | $827.75 | 70.9% |
 
-**Biggest weekly mover:** Wheat (ZW=F) jumped +4.01 % over the week, the largest weekly gain among the core crop contracts.
+The biggest weekly mover is **Soybeans (+0.76 %)**, reflecting a modest rebound after a week of selling pressure. Corn and wheat continue to slide, both down over 3 % for the week, while sugar and cotton remain in positive territory, with cotton enjoying a 5.31 % weekly gain.
 
 ### Agricultural ETFs  
 
 | Ticker | Name | Price | Day | Week | 52w Low | 52w High | % of High |
 |--------|------|------:|----:|-----:|--------:|---------:|----------:|
-| CORN | Teucrium Corn Fund | $17.3700 | -1.03% | +0.64% | $16.47 | $20.29 | 85.6% |
-| SOYB | Teucrium Soybean Fund | $26.3100 | +0.08% | -0.15% | $21.71 | $28.14 | 93.5% |
-| WEAT | Teucrium Wheat Fund | $21.2200 | -1.07% | -0.79% | $19.88 | $28.00 | 75.8% |
-| CANE | Teucrium Sugar Fund | $10.9300 | -0.27% | -3.10% | $9.02 | $12.47 | 87.7% |
-| TAGS | Teucrium Agricultural Fund | $25.1000 | -0.79% | -0.83% | $22.56 | $28.77 | 87.2% |
-| DBA | Invesco DB Agriculture Fund | $26.4800 | -0.45% | +0.04% | $25.24 | $29.49 | 89.8% |
+| CORN | Teucrium Corn Fund | $16.8700 | -0.24% | -2.60% | $16.47 | $20.29 | 83.1% |
+| SOYB | Teucrium Soybean Fund | $26.3300 | -0.64% | +0.38% | $21.71 | $28.14 | 93.6% |
+| WEAT | Teucrium Wheat Fund | $20.4100 | -1.07% | -3.04% | $19.88 | $28.00 | 72.9% |
+| CANE | Teucrium Sugar Fund | $10.6200 | +0.19% | -0.56% | $9.02 | $12.47 | 85.2% |
+| TAGS | Teucrium Agricultural Fund | $24.5400 | -0.28% | -1.29% | $22.56 | $28.77 | 85.3% |
+| DBA | Invesco DB Agriculture Fund | $26.0600 | -0.84% | -1.40% | $25.24 | $29.49 | 88.4% |
 
-**Best performer:** The Teucrium Soybean Fund (SOYB) holds the highest % of 52‑week high at 93.5 %.  
-**Worst performer:** The Teucrium Wheat Fund (WEAT) is the lowest at 75.8 % of its 52‑week high.
+**Best performer:** *SOYB* (+0.38 % week) and *CANE* (+0.19 % week) reflect the underlying commodity strength in soybeans and sugar.  
+**Worst performer:** *WEAT* and *CORN* both down over 3 % this week, mirroring the front‑month futures.
 
 ---  
 
@@ -57,122 +61,145 @@ Overall, the market appears to be **mispriced on Cotton** and **potentially unde
 
 ### Soybeans  
 
-**Current Price:** $1,258.0000 | **Weekly Change:** -0.24 % | **52w Position:** 94.7 %  
+- **Current Price:** $1,264.25  
+- **Weekly Change:** +0.76 %  
+- **52w Position:** 95.2 % of high  
 
 **Spectral Velocity Analysis:**  
-- **Iowa, US:** Velocity +0.23034 /16 days (positive, improving).  
-- **Mato Grosso, BR:** Velocity +0.24474 /16 days (positive, improving).  
+- Iowa node velocity: **+0.23392 / 16 days** (positive, improving).  
+- Mato Grosso node velocity: **+0.25075 / 16 days** (positive, improving).  
 
 **Signal vs Price Divergence:**  
-Both U.S. and Brazilian soybean nodes show strong positive velocity, indicating robust greening. The price is near the 52‑week high, suggesting the market is largely in sync with the satellite signal. No significant mispricing is evident.
+The satellite signal shows a strong positive trend in both the U.S. Midwest and Brazil’s Mato Grosso, yet the price is slightly down today. The divergence suggests that the market has not yet fully incorporated the early greening momentum, potentially creating a short‑term upside.
 
 **Investor Implications:**  
-- **Target:** Hold current positions; consider adding at $1,260–$1,280 if a short‑term pullback occurs.  
-- **Rationale:** Positive velocity and high price imply continued demand support; any minor price correction would likely be temporary.
+- **Target:** $1,300–$1,320 range, based on the 95 % of high position and positive velocity.  
+- **Rationale:** The positive velocity indicates continued greening; if the market remains lagging, a modest rally is plausible before the 52‑week high is approached.  
+- **Risk:** Weather shocks or supply‑side news could reverse the trend; monitor the USDA WASDE and the next crop‑condition report.
 
 ---
 
 ### Corn  
 
-**Current Price:** $460.0000 | **Weekly Change:** +4.43 % | **52w Position:** 84.7 %  
+- **Current Price:** $427.25  
+- **Weekly Change:** -3.61 %  
+- **52w Position:** 78.7 % of high  
 
 **Spectral Velocity Analysis:**  
-- **Iowa, US:** Velocity +0.24763 /16 days (positive).  
-- **Mato Grosso, BR:** Velocity +0.0014 /16 days (positive but negligible).  
+- Iowa node velocity: **+0.003 / 16 days** (nearly flat, slight improvement).  
 
 **Signal vs Price Divergence:**  
-U.S. corn shows a healthy positive velocity, while the Brazilian node is flat. The price is moderately high but not near the 52‑week high, suggesting a slight undervaluation relative to U.S. satellite trends.
+The near‑flat velocity suggests marginal improvement, but the price decline indicates a bearish bias. The market may be over‑reacting to short‑term weather concerns, as the NDVI trend does not yet signal a significant downturn.
 
 **Investor Implications:**  
-- **Target:** Add positions to $470–$480 if the price dips below $455.  
-- **Rationale:** Positive U.S. velocity supports a bullish stance; the Brazilian flatness may dampen global supply, tightening futures.
+- **Target:** $440–$450 if the price recovers from the current 78.7 % high position.  
+- **Rationale:** A slight uptick in velocity could precede a price rebound; the flat trend may soon turn positive if planting progresses.  
+- **Risk:** Continued negative velocity or a weather event could push prices lower; watch the Iowa planting data.
 
 ---
 
 ### Wheat  
 
-**Current Price:** $583.0000 | **Weekly Change:** +4.01 % | **52w Position:** 76.0 %  
+- **Current Price:** $534.75  
+- **Weekly Change:** -3.26 %  
+- **52w Position:** 69.7 % of high  
 
 **Spectral Velocity Analysis:**  
-- **Kansas, US:** Velocity +0.19875 /16 days (positive).  
+- Kansas node velocity: **+0.20853 / 16 days** (positive, healthy grain filling).  
 
 **Signal vs Price Divergence:**  
-Positive velocity in Kansas indicates healthy grain‑filling, yet the price is only 76 % of the 52‑week high, suggesting a potential undervaluation.
+Positive velocity indicates healthy grain filling, yet the price is down. The market may be pricing in a potential post‑harvest decline, but the satellite data suggests the crop remains robust.
 
 **Investor Implications:**  
-- **Target:** Consider buying at $570–$580; a rally to $590–$600 would be justified by the satellite trend.  
-- **Rationale:** Positive velocity and a lower price relative to the 52‑week high create a value opportunity.
+- **Target:** $560–$580, aligning with the 69.7 % high position and positive velocity.  
+- **Rationale:** If the velocity trend continues, a price rally could occur before the 52‑week high is reached.  
+- **Risk:** A sudden weather shock or a change in demand forecasts could dampen the rally.
 
 ---
 
 ### Sugar  
 
-**Current Price:** $18.0800 | **Weekly Change:** -3.21 % | **52w Position:** 85.6 %  
+- **Current Price:** $17.57  
+- **Weekly Change:** -0.28 %  
+- **52w Position:** 83.2 % of high  
 
 **Spectral Velocity Analysis:**  
-- **São Paulo, BR:** Velocity +0.22779 /16 days (positive, decelerating).  
+- São Paulo node velocity: **+0.21989 / 16 days** (positive, decelerating).  
 
 **Signal vs Price Divergence:**  
-The price is near the 52‑week high, but the velocity is still positive, albeit decelerating. The market remains slightly over‑valued relative to the satellite signal, but the deceleration suggests a potential near‑term correction.
+The positive, decelerating velocity confirms robust growth momentum, supporting the current price rally. The market is aligned with the satellite signal.
 
 **Investor Implications:**  
-- **Target:** Hold; consider selling if the price falls below $17.50.  
-- **Rationale:** Positive velocity supports a bullish stance, but the deceleration and high price warrant caution.
+- **Target:** $18.00–$18.50, staying within the 83 % high range.  
+- **Rationale:** The decelerating positive velocity suggests a gradual slowdown, but the price remains in an upward trajectory.  
+- **Risk:** A sudden change in sugar demand or a supply shock could reverse the trend.
 
 ---
 
 ### Cotton  
 
-**Current Price:** $88.7800 | **Weekly Change:** +8.32 % | **52w Position:** 96.8 %  
+- **Current Price:** $92.39  
+- **Weekly Change:** +5.31 %  
+- **52w Position:** 100 % of high  
 
 **Spectral Velocity Analysis:**  
-- **Xinjiang, CN:** Velocity +0.0046 /16 days (positive but very low).  
+- Xinjiang node velocity: **+0.17852 / 16 days** (positive, vigorous early growth).  
 
 **Signal vs Price Divergence:**  
-The price is at the upper end of the 52‑week range, yet the NDVI velocity is essentially flat. This divergence indicates that the market may be over‑pricing the crop relative to the satellite‑observed greening trend.
+The positive velocity aligns with the price surge; the market is fully reflecting the satellite‑derived momentum.
 
 **Investor Implications:**  
-- **Target:** Consider reducing positions if the price climbs above $90.  
-- **Rationale:** The flat velocity suggests limited greening momentum; a price rally beyond $90 may be unsustainable.
+- **Target:** $95–$98, approaching the 52‑week high.  
+- **Rationale:** The price is at its 52‑week high; a modest pullback could precede a rebound.  
+- **Risk:** Over‑valuation risk; monitor the upcoming cotton harvest reports.
 
 ---  
 
 ## ETF Technical Audit  
 
-- **CORN (Teucrium Corn Fund)** – $17.3700, -1.03 % (week), 85.6 % of 52‑week high. The ETF tracks the corn futures, and its price aligns with the positive velocity in U.S. corn, supporting a bullish stance.  
-- **SOYB (Teucrium Soybean Fund)** – $26.3100, +0.08 % (week), 93.5 % of 52‑week high. The high % of 52‑week high reflects the near‑peak soybean price and the strong positive velocity in both U.S. and Brazilian soybean regions.  
-- **WEAT (Teucrium Wheat Fund)** – $21.2200, -1.07 % (week), 75.8 % of 52‑week high. The lower % of high and positive velocity in Kansas suggest a potential undervaluation.  
-- **CANE (Teucrium Sugar Fund)** – $10.9300, -0.27 % (week), 87.7 % of 52‑week high. The price is near the 52‑week high, mirroring the positive but decelerating velocity in São Paulo.  
-- **TAGS (Teucrium Agricultural Fund)** – $25.1000, -0.79 % (week), 87.2 % of 52‑week high. Broad exposure to all crops; its performance is consistent with the mixed signals across the individual commodities.  
-- **DBA (Invesco DB Agriculture Fund)** – $26.4800, -0.45 % (week), 89.8 % of 52‑week high. The ETF’s price reflects a composite of commodity futures, largely in line with the overall bullish sentiment in corn and soybeans.
+**CORN** – $16.87, -0.24 % week, 83.1 % of high.  
+The ETF’s performance mirrors the front‑month corn futures, both lagging behind the positive NDVI velocity in Iowa. The slight weekly decline suggests a lag in the ETF’s tracking of the underlying crop’s improving greening trend.
+
+**SOYB** – $26.33, -0.64 % week, 93.6 % of high.  
+Despite a modest weekly decline, the ETF remains near the 95 % high of the soybean futures, reflecting the strong positive velocity in Iowa and Mato Grosso. The ETF’s slight underperformance relative to futures may be due to tracking error or a lag in incorporating the satellite signal.
+
+**WEAT** – $20.41, -1.07 % week, 72.9 % of high.  
+The ETF’s decline aligns with the front‑month wheat futures, both trading below the 70 % high. The positive velocity in Kansas suggests potential upside that the ETF has yet to capture fully.
+
+**CANE** – $10.62, +0.19 % week, 85.2 % of high.  
+The ETF’s modest gain mirrors the sugar futures’ positive momentum, both supported by the positive velocity in São Paulo. The ETF remains slightly below the 90 % high, indicating a small tracking lag.
+
+**TAGS** – $24.54, -0.28 % week, 85.3 % of high.  
+The multi‑commodity fund’s performance is consistent with the underlying commodity mix, reflecting the mixed signals across soybeans, corn, wheat, and sugar.
+
+**DBA** – $26.06, -0.84 % week, 88.4 % of high.  
+The fixed‑income agriculture fund shows a moderate decline, consistent with the broader commodity downturn in corn and wheat, while remaining above 80 % of the 52‑week high.
 
 ---  
 
 ## Spectral Alpha This Week  
 
-The most striking divergence between satellite and price data occurs in **Cotton (Xinjiang)**. The NDVI velocity is **+0.0046 /16 days** (essentially flat), while the price sits at **$88.78**, **96.8 %** of the 52‑week high. The z‑score for this node is **+4.24**, indicating that the current greening level is well above the 2000‑2015 baseline, yet the velocity is negligible. This mismatch suggests that the market may be pricing in a future greening surge that is not yet reflected in the current satellite data.
+The most striking divergence this week is the **Soybeans (Iowa) node**. While the front‑month soybean contract is trading at **$1,264.25** (‑0.61 % today, +0.76 % this week) and sits at **95.2 % of its 52‑week high**, the NDVI velocity of **+0.23392 / 16 days** indicates a strong, improving greening trend. In contrast, the **Corn (Iowa) node** shows a near‑flat velocity of **+0.003 / 16 days**, yet the front‑month corn contract is down **3.61 %** this week and at **78.7 % of its 52‑week high**.  
 
-Other notable nodes:  
-- **Soybeans – Iowa**: Velocity **+0.23034 /16 days**, z‑score **–7.28** (negative, indicating a slowdown relative to the baseline). Price **$1,258.00** (94.7 % of high).  
-- **Corn – Iowa**: Velocity **+0.24763 /16 days**, z‑score **–2.47**. Price **$460.00** (84.7 % of high).  
-- **Wheat – Kansas**: Velocity **+0.19875 /16 days**, z‑score **–1.96**. Price **$583.00** (76.0 % of high).  
-- **Sugar – São Paulo**: Velocity **+0.22779 /16 days**, z‑score **+8.6**. Price **$18.08** (85.6 % of high).  
+The **Wheat (Kansas) node** presents a positive velocity of **+0.20853 / 16 days**, supporting healthy grain filling, yet the front‑month wheat contract is down **3.26 %** this week and at **69.7 % of its 52‑week high**.  
 
-The combination of high z‑scores (Sugar) and low velocities (Cotton) underscores the importance of pairing absolute greening levels with trend analysis. A high z‑score alone does not guarantee momentum; velocity must be considered to assess whether the crop is truly improving or merely maintaining a high baseline.
+**Sugar (São Paulo)** and **Cotton (Xinjiang)** both show positive velocities (**+0.21989 / 16 days** and **+0.17852 / 16 days**, respectively) that are in line with their price movements, confirming that the market is largely in sync with the satellite signal for these commodities.
+
+The divergence in soybeans is the clearest signal of a potential mispricing: the market has not yet fully integrated the early greening momentum captured by Sentinel‑2. If the velocity trend continues, we anticipate a price rally that could bring the contract closer to its 52‑week high.
 
 ---  
 
 ## What to Watch Next Week  
 
-- **Price Levels**: Monitor if Cotton futures breach **$90.00**; a break above could confirm a bullish reversal.  
-- **WASDE Release**: Expected on **Wednesday, Dec 7**; focus on U.S. corn and soybean supply/demand projections.  
-- **NDVI Inflection**: Watch for a change in velocity in Xinjiang cotton; a positive acceleration would validate the current price rally.  
-- **Weather Alerts**: Late‑May drought risk in Kansas could affect wheat grain‑filling; keep an eye on precipitation forecasts.  
-- **Macro Data**: U.S. CPI and Fed policy statements may influence risk‑off sentiment, impacting commodity volatility.
+- **Soybean price target:** Monitor for a rebound above **$1,300**; a crossing of the 95 % high could trigger a bullish breakout.  
+- **Corn planting data:** Watch the USDA’s weekly planting report for Iowa; a slower than expected planting rate could dampen the positive velocity.  
+- **Wheat grain‑filling reports:** Keep an eye on the Kansas grain‑filling data; a decline could reverse the positive velocity trend.  
+- **Sugar supply outlook:** The upcoming USDA sugar supply forecast (WASDE) on 12/12 will influence the price trajectory.  
+- **Cotton harvest progress:** The Xinjiang harvest schedule (June–July) will determine if the positive velocity sustains into the harvest window.  
 
 ---  
 
-*The QuantAgri Intelligence Weekly · December 05, 2026*  
-*Prices: Yahoo Finance (live, 2026‑12‑05). Spectral data: Planetary Computer Sentinel‑2 L2A.*  
+*The QuantAgri Intelligence Weekly · December 12, 2026*  
+*Prices: Yahoo Finance (live, 2026‑12‑12). Spectral data: Planetary Computer Sentinel‑2 L2A.*  
 *NDVI velocity and z‑scores computed by QuantAgri internal pipeline from Sentinel‑2 time series; figures may differ from third‑party vegetation indices.*  
 *Futures prices: Yahoo Finance continuous front‑month (=F) contracts; 52‑week ranges span rolled contracts and may differ from specific expiry‑contract ranges (e.g., Jul‑2026). Not investment advice.*
