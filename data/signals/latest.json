@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T13:53:40.132572+00:00",
-  "date": "2026-12-31",
+  "generatedAt": "2027-01-01T14:14:10.451354+00:00",
+  "date": "2027-01-01",
   "version": "v2",
   "signalCount": 25,
   "errors": [],
@@ -10,54 +10,54 @@
       "region": "Iowa US",
       "sentiment": "Bearish",
       "confidence": 0.85,
-      "rationale": "Velocity z\u2011score of \u20136.758 and heat\u2011senescence quadrant III signal strong negative growth despite moderate moisture (LSWI z\u2011score 0.63). The season peaked in June but velocity has declined sharply, indicating a bearish outlook.",
-      "peakNdvi": 0.9014,
-      "peakLswi": 0.3842,
-      "velZscore": -6.758,
-      "lswiZscore": 0.63,
-      "dominantQuadrant": "III",
-      "spectralVelocity": "+0.0046/16d",
-      "macroRegime": "neutral",
+      "rationale": "The season velocity z\u2011score of -7.394 signals a severe decline in growth rate relative to the 2000\u20112015 baseline, and the dominant quadrant IV indicates a drought collapse scenario. Combined with the modestly positive LSWI z\u2011score, the overall spectral picture points to a bearish outlook for soybean futures this season.",
+      "peakNdvi": 0.9137,
+      "peakLswi": 0.3843,
+      "velZscore": -7.394,
+      "lswiZscore": 0.357,
+      "dominantQuadrant": "IV",
+      "spectralVelocity": "+0.25552/16d",
+      "macroRegime": "El Nino drought stress",
       "strategy": {
         "action": "SHORT",
-        "entryZone": "near current futures price",
-        "stopLoss": "+5% of entry",
-        "takeProfit": "\u201310% of entry",
-        "riskReward": "2:1"
+        "entryZone": "current price",
+        "stopLoss": "2% above entry",
+        "takeProfit": "5% below entry",
+        "riskReward": "2.5:1"
       },
       "featureBlocks": [
         {
           "name": "NDVI Velocity Z-Score",
           "status": "Fail",
-          "signal": "Velocity far below baseline, indicating strong negative growth",
+          "signal": "Velocity anomaly indicates strong negative growth",
           "weight": 0.3
         },
         {
           "name": "LSWI Moisture Z-Score",
           "status": "Pass",
-          "signal": "Moisture within normal range",
+          "signal": "Moisture slightly above baseline",
           "weight": 0.25
         },
         {
           "name": "Quadrant Classification",
           "status": "Fail",
-          "signal": "Heat senescence quadrant III, negative growth",
+          "signal": "Dominant quadrant IV signals drought collapse",
           "weight": 0.15
         },
         {
           "name": "Cloud Cover QA",
           "status": "Pass",
-          "signal": "Zero cloud cover, data quality high",
+          "signal": "No cloud contamination",
           "weight": 0.1
         },
         {
           "name": "Macro Regime",
           "status": "Pass",
-          "signal": "Neutral macro regime, no overriding climate signal",
+          "signal": "Macro regime aligns with drought stress",
           "weight": 0.2
         }
       ],
-      "generatedAt": "2026-12-31T13:53:40.132572+00:00",
+      "generatedAt": "2027-01-01T14:14:10.451354+00:00",
       "ndviSource": "simulated",
       "zscoreAvail": true
     },
@@ -65,95 +65,39 @@
       "commodity": "Soybeans",
       "region": "Illinois US",
       "sentiment": "Bearish",
-      "confidence": 0.78,
-      "rationale": "The velocity z\u2011score of \u20136.96 indicates a sharp decline in greenness relative to the 2000\u20112015 baseline, while the LSWI z\u2011score of +0.84 shows adequate moisture. The dominant quadrant III (heat senescence) confirms that the crop is cooling down under heat stress, suggesting a downward trend for futures.",
-      "peakNdvi": 0.9206,
-      "peakLswi": 0.3982,
-      "velZscore": -6.957,
-      "lswiZscore": 0.841,
-      "dominantQuadrant": "III",
-      "spectralVelocity": "+0.242/16d",
-      "macroRegime": "neutral",
+      "confidence": 0.6,
+      "rationale": "Velocity z\u2011score of \u20135.94 indicates markedly slower growth than the 2000\u20112015 baseline, and the dominant quadrant IV (\u2013vel/\u2013lswi) signals a drought\u2011collapse scenario.  Despite a moderate LSWI z\u2011score (+0.56) and a peak NDVI of 0.90, the overall spectral trend points to a weak crop cycle.",
+      "peakNdvi": 0.9029,
+      "peakLswi": 0.3833,
+      "velZscore": -5.94,
+      "lswiZscore": 0.558,
+      "dominantQuadrant": "IV",
+      "spectralVelocity": "+0.219/16d",
+      "macroRegime": "Neutral",
       "strategy": {
         "action": "SHORT",
-        "entryZone": "current price",
-        "stopLoss": "+2%",
-        "takeProfit": "-4%",
-        "riskReward": "2:1"
-      },
-      "featureBlocks": [
-        {
-          "name": "NDVI Velocity Z-Score",
-          "status": "Fail",
-          "signal": "Velocity far below baseline, indicating rapid senescence",
-          "weight": 0.3
-        },
-        {
-          "name": "LSWI Moisture Z-Score",
-          "status": "Pass",
-          "signal": "Moisture above baseline, mitigating drought risk",
-          "weight": 0.25
-        },
-        {
-          "name": "Quadrant Classification",
-          "status": "Fail",
-          "signal": "Quadrant III signals heat\u2011induced senescence",
-          "weight": 0.15
-        },
-        {
-          "name": "Cloud Cover QA",
-          "status": "Pass",
-          "signal": "Zero cloud cover, data integrity confirmed",
-          "weight": 0.1
-        },
-        {
-          "name": "Macro Regime",
-          "status": "Pass",
-          "signal": "No strong ENSO signal, regime neutral",
-          "weight": 0.2
-        }
-      ],
-      "generatedAt": "2026-12-31T13:53:40.132572+00:00",
-      "ndviSource": "simulated",
-      "zscoreAvail": true
-    },
-    {
-      "commodity": "Soybeans",
-      "region": "Indiana US",
-      "sentiment": "Bearish",
-      "confidence": 0.55,
-      "rationale": "Velocity z\u2011score of \u20137.229 signals a sharp decline in greenness, while the positive LSWI z\u2011score (0.492) indicates moisture is not limiting. The dominant heat\u2011senescence quadrant (III) confirms that the fall in velocity is driven by heat stress rather than drought.",
-      "peakNdvi": 0.9046,
-      "peakLswi": 0.3838,
-      "velZscore": -7.229,
-      "lswiZscore": 0.492,
-      "dominantQuadrant": "III",
-      "spectralVelocity": "+0.2454/16d",
-      "macroRegime": "neutral",
-      "strategy": {
-        "action": "SHORT",
-        "entryZone": "near current futures price",
+        "entryZone": "Near current futures price",
         "stopLoss": "+2% of entry",
-        "takeProfit": "\u20134% of entry",
-        "riskReward": "2:1"
+        "takeProfit": "\u20135% of entry",
+        "riskReward": "2.5:1"
       },
       "featureBlocks": [
         {
           "name": "NDVI Velocity Z-Score",
           "status": "Fail",
-          "signal": "Strong negative velocity indicates declining greenness",
+          "signal": "Strong negative velocity z\u2011score indicates suppressed growth",
           "weight": 0.3
         },
         {
           "name": "LSWI Moisture Z-Score",
           "status": "Pass",
-          "signal": "Moisture within normal range",
+          "signal": "Positive moisture z\u2011score suggests adequate water but not enough to offset low velocity",
           "weight": 0.25
         },
         {
           "name": "Quadrant Classification",
           "status": "Fail",
-          "signal": "Heat senescence (III) dominates, signaling stress",
+          "signal": "Dominant quadrant IV signals drought collapse",
           "weight": 0.15
         },
         {
@@ -165,11 +109,67 @@
         {
           "name": "Macro Regime",
           "status": "Pass",
-          "signal": "Neutral climate regime, no overriding macro factor",
+          "signal": "Neutral climate regime; no overriding El Ni\u00f1o/La Ni\u00f1a effects",
           "weight": 0.2
         }
       ],
-      "generatedAt": "2026-12-31T13:53:40.132572+00:00",
+      "generatedAt": "2027-01-01T14:14:10.451354+00:00",
+      "ndviSource": "simulated",
+      "zscoreAvail": true
+    },
+    {
+      "commodity": "Soybeans",
+      "region": "Indiana US",
+      "sentiment": "Bearish",
+      "confidence": 0.82,
+      "rationale": "Velocity z\u2011score of \u20136.87 indicates a strong lag in greening relative to the 2000\u20112015 baseline, while the LSWI z\u2011score of +0.53 shows only moderate moisture. The dominant quadrant IV (\u2013velocity, \u2013LSWI) signals a drought\u2011collapse scenario, and the peak NDVI has already been reached, leaving little room for further growth.",
+      "peakNdvi": 0.9054,
+      "peakLswi": 0.3938,
+      "velZscore": -6.871,
+      "lswiZscore": 0.533,
+      "dominantQuadrant": "IV",
+      "spectralVelocity": "+0.25228/16d",
+      "macroRegime": "neutral",
+      "strategy": {
+        "action": "SHORT",
+        "entryZone": "1200\u20131220 USD/ton",
+        "stopLoss": "1250 USD/ton",
+        "takeProfit": "1150 USD/ton",
+        "riskReward": "2.5:1"
+      },
+      "featureBlocks": [
+        {
+          "name": "NDVI Velocity Z-Score",
+          "status": "Fail",
+          "signal": "Velocity far below baseline (\u20136.87 SD).",
+          "weight": 0.3
+        },
+        {
+          "name": "LSWI Moisture Z-Score",
+          "status": "Pass",
+          "signal": "Moderate moisture (+0.53 SD).",
+          "weight": 0.25
+        },
+        {
+          "name": "Quadrant Classification",
+          "status": "Fail",
+          "signal": "Quadrant IV indicates drought collapse.",
+          "weight": 0.15
+        },
+        {
+          "name": "Cloud Cover QA",
+          "status": "Pass",
+          "signal": "0% cloud cover, data quality high.",
+          "weight": 0.1
+        },
+        {
+          "name": "Macro Regime",
+          "status": "Pass",
+          "signal": "No strong El Ni\u00f1o/La Ni\u00f1a influence detected.",
+          "weight": 0.2
+        }
+      ],
+      "generatedAt": "2027-01-01T14:14:10.451354+00:00",
       "ndviSource": "simulated",
       "zscoreAvail": true
     },
@@ -177,74 +177,18 @@
       "commodity": "Soybeans",
       "region": "Minnesota US",
       "sentiment": "Bearish",
-      "confidence": 0.6,
-      "rationale": "Velocity z-score of -8.128 signals a strong negative growth trend and the dominant Quadrant III (heat senescence) indicates early crop senescence, despite above\u2011baseline moisture (LSWI z-score 0.618).",
-      "peakNdvi": 0.9474,
-      "peakLswi": 0.3949,
-      "velZscore": -8.128,
-      "lswiZscore": 0.618,
-      "dominantQuadrant": "III",
-      "spectralVelocity": "-0.23842/16d",
+      "confidence": 0.85,
+      "rationale": "The season\u2011long velocity z\u2011score of \u20136.55 signals a pronounced decline in greenness, while the dominant quadrant IV classification indicates a drought\u2011collapse scenario. Despite a modestly positive LSWI z\u2011score, the negative velocity dominates the outlook.",
+      "peakNdvi": 0.9029,
+      "peakLswi": 0.3917,
+      "velZscore": -6.553,
+      "lswiZscore": 0.415,
+      "dominantQuadrant": "IV",
+      "spectralVelocity": "0.22067/16d",
       "macroRegime": "neutral",
       "strategy": {
         "action": "SHORT",
-        "entryZone": "current price +/-5%",
-        "stopLoss": "5% above entry",
-        "takeProfit": "15% below entry",
-        "riskReward": "3:1"
-      },
-      "featureBlocks": [
-        {
-          "name": "NDVI Velocity Z-Score",
-          "status": "Fail",
-          "signal": "Velocity z-score -8.128 indicates a strong negative growth trend.",
-          "weight": 0.3
-        },
-        {
-          "name": "LSWI Moisture Z-Score",
-          "status": "Pass",
-          "signal": "LSWI z-score 0.618 indicates above\u2011baseline moisture.",
-          "weight": 0.25
-        },
-        {
-          "name": "Quadrant Classification",
-          "status": "Fail",
-          "signal": "Quadrant III indicates heat senescence.",
-          "weight": 0.15
-        },
-        {
-          "name": "Cloud Cover QA",
-          "status": "Pass",
-          "signal": "No cloud interference (0% cloud).",
-          "weight": 0.1
-        },
-        {
-          "name": "Macro Regime",
-          "status": "Caution",
-          "signal": "Macro regime not determined from available data.",
-          "weight": 0.2
-        }
-      ],
-      "generatedAt": "2026-12-31T13:53:40.132572+00:00",
-      "ndviSource": "simulated",
-      "zscoreAvail": true
-    },
-    {
-      "commodity": "Soybeans",
-      "region": "Nebraska US",
-      "sentiment": "Bearish",
-      "confidence": 0.25,
-      "rationale": "The season\u2019s velocity z\u2011score of \u20137.3 indicates a severe slowdown in greening relative to the 2000\u20112015 baseline, while the LSWI z\u2011score of \u20130.07 is near neutral, suggesting moisture is not the limiting factor. The dominant quadrant III (heat senescence) and the late\u2011season decline in velocity reinforce a bearish outlook.",
-      "peakNdvi": 0.9328,
-      "peakLswi": 0.3763,
-      "velZscore": -7.288,
-      "lswiZscore": -0.065,
-      "dominantQuadrant": "III",
-      "spectralVelocity": "+0.20568/16d",
-      "macroRegime": "neutral",
-      "strategy": {
-        "action": "SHORT",
-        "entryZone": "current price",
+        "entryZone": "near current price",
         "stopLoss": "+5% of entry",
         "takeProfit": "\u201310% of entry",
         "riskReward": "2:1"
@@ -253,35 +197,91 @@
         {
           "name": "NDVI Velocity Z-Score",
           "status": "Fail",
-          "signal": "Velocity z\u2011score far below baseline, indicating strong negative trend",
+          "signal": "Strong negative velocity indicates declining vigor",
           "weight": 0.3
         },
         {
           "name": "LSWI Moisture Z-Score",
           "status": "Pass",
-          "signal": "LSWI z\u2011score near zero, moisture not a concern",
+          "signal": "Slightly positive moisture signal but outweighed by velocity",
           "weight": 0.25
         },
         {
           "name": "Quadrant Classification",
           "status": "Fail",
-          "signal": "Quadrant III signals heat senescence and yield stress",
+          "signal": "Quadrant IV signals drought collapse",
           "weight": 0.15
         },
         {
           "name": "Cloud Cover QA",
           "status": "Pass",
-          "signal": "Zero cloud cover, data quality high",
+          "signal": "Zero cloud cover ensures data integrity",
+          "weight": 0.1
+        },
+        {
+          "name": "Macro Regime",
+          "status": "Caution",
+          "signal": "No clear El Ni\u00f1o/La Ni\u00f1a signal; regime considered neutral",
+          "weight": 0.2
+        }
+      ],
+      "generatedAt": "2027-01-01T14:14:10.451354+00:00",
+      "ndviSource": "simulated",
+      "zscoreAvail": true
+    },
+    {
+      "commodity": "Soybeans",
+      "region": "Nebraska US",
+      "sentiment": "Bearish",
+      "confidence": 0.45,
+      "rationale": "The season\u2019s velocity z\u2011score of \u20137.33 indicates a severe slowdown in greening, while the dominant quadrant IV signals a drought\u2011collapse scenario.  Despite a moderately positive moisture z\u2011score (0.73), the negative velocity dominates, pointing to a bearish outlook.",
+      "peakNdvi": 0.9296,
+      "peakLswi": 0.404,
+      "velZscore": -7.33,
+      "lswiZscore": 0.728,
+      "dominantQuadrant": "IV",
+      "spectralVelocity": "+0.23946/16d",
+      "macroRegime": "neutral",
+      "strategy": {
+        "action": "SHORT",
+        "entryZone": "current price",
+        "stopLoss": "+5%",
+        "takeProfit": "-10%",
+        "riskReward": "2:1"
+      },
+      "featureBlocks": [
+        {
+          "name": "NDVI Velocity Z-Score",
+          "status": "Fail",
+          "signal": "Strong negative velocity z\u2011score indicates poor greening",
+          "weight": 0.3
+        },
+        {
+          "name": "LSWI Moisture Z-Score",
+          "status": "Pass",
+          "signal": "Positive moisture z\u2011score suggests adequate soil moisture",
+          "weight": 0.25
+        },
+        {
+          "name": "Quadrant Classification",
+          "status": "Fail",
+          "signal": "Dominant quadrant IV signals drought collapse",
+          "weight": 0.15
+        },
+        {
+          "name": "Cloud Cover QA",
+          "status": "Pass",
+          "signal": "Zero cloud cover ensures data integrity",
           "weight": 0.1
         },
         {
           "name": "Macro Regime",
           "status": "Pass",
-          "signal": "No strong ENSO signal, regime considered neutral",
+          "signal": "Neutral macro regime, no overriding climate bias",
           "weight": 0.2
         }
       ],
-      "generatedAt": "2026-12-31T13:53:40.132572+00:00",
+      "generatedAt": "2027-01-01T14:14:10.451354+00:00",
       "ndviSource": "simulated",
       "zscoreAvail": true
     },
@@ -289,39 +289,263 @@
       "commodity": "Soybeans",
       "region": "Mato Grosso BR",
       "sentiment": "Bearish",
-      "confidence": 0.65,
-      "rationale": "The season\u2019s velocity z\u2011score of \u20137.524 indicates a markedly slower greening relative to the 2000\u20112015 baseline, while the positive LSWI z\u2011score (0.89) signals above\u2011average moisture. Dominant quadrant III (heat senescence) and the late\u2011season decline in velocity suggest a weakening crop, supporting a bearish outlook.",
-      "peakNdvi": 0.9395,
-      "peakLswi": 0.4144,
-      "velZscore": -7.524,
-      "lswiZscore": 0.89,
-      "dominantQuadrant": "III",
-      "spectralVelocity": "+0.002/16d",
-      "macroRegime": "neutral",
+      "confidence": 0.85,
+      "rationale": "Velocity z\u2011score of \u20137.7 indicates a severe slowdown in greening relative to the 2000\u20112015 baseline, and the dominant IV quadrant (\u2013vel/\u2013lswi) signals drought collapse.  Despite a high peak NDVI, the negative velocity and near\u2011neutral moisture suggest a stressed crop.",
+      "peakNdvi": 0.95,
+      "peakLswi": 0.3719,
+      "velZscore": -7.695,
+      "lswiZscore": 0.02,
+      "dominantQuadrant": "IV",
+      "spectralVelocity": "+0.25174/16d",
+      "macroRegime": "El\u202fNino drought stress",
       "strategy": {
         "action": "SHORT",
-        "entryZone": "basis or price range",
-        "stopLoss": "2% above entry",
-        "takeProfit": "5% below entry",
-        "riskReward": "2.5:1"
+        "entryZone": "basis \u00b10.5%",
+        "stopLoss": "+2%",
+        "takeProfit": "\u20134%",
+        "riskReward": "2:1"
       },
       "featureBlocks": [
         {
           "name": "NDVI Velocity Z-Score",
-          "status": "Caution",
-          "signal": "Velocity z\u2011score far below baseline, indicating slower growth",
+          "status": "Fail",
+          "signal": "Velocity far below baseline (\u20137.7\u03c3)",
           "weight": 0.3
         },
         {
           "name": "LSWI Moisture Z-Score",
           "status": "Pass",
-          "signal": "Positive moisture z\u2011score, above baseline",
+          "signal": "Near\u2011neutral moisture (0.02\u03c3)",
           "weight": 0.25
         },
         {
           "name": "Quadrant Classification",
           "status": "Fail",
-          "signal": "Quadrant III (heat senescence) signals stress",
+          "signal": "IV quadrant indicates drought collapse",
+          "weight": 0.15
+        },
+        {
+          "name": "Cloud Cover QA",
+          "status": "Pass",
+          "signal": "0% cloud cover",
+          "weight": 0.1
+        },
+        {
+          "name": "Macro Regime",
+          "status": "Pass",
+          "signal": "El\u202fNino conditions likely to exacerbate drought",
+          "weight": 0.2
+        }
+      ],
+      "generatedAt": "2027-01-01T14:14:10.451354+00:00",
+      "ndviSource": "simulated",
+      "zscoreAvail": true
+    },
+    {
+      "commodity": "Soybeans",
+      "region": "Buenos Aires AR",
+      "sentiment": "Bearish",
+      "confidence": 0.32,
+      "rationale": "The season\u2019s velocity z\u2011score of \u20136.729 signals a pronounced decline in greenness relative to the 2000\u20112015 baseline, while the LSWI z\u2011score of +0.46 indicates only moderate moisture. The dominant IV quadrant (\u2013vel/\u2013lswi) confirms a drought\u2011collapse scenario, suggesting a bearish outlook for the near\u2011term futures market.",
+      "peakNdvi": 0.909,
+      "peakLswi": 0.3886,
+      "velZscore": -6.729,
+      "lswiZscore": 0.46,
+      "dominantQuadrant": "IV",
+      "spectralVelocity": "+0.24063/16d",
+      "macroRegime": "La Nina tightening",
+      "strategy": {
+        "action": "SHORT",
+        "entryZone": "Current price \u00b11%",
+        "stopLoss": "Entry +2%",
+        "takeProfit": "Entry \u20134%",
+        "riskReward": "2:1"
+      },
+      "featureBlocks": [
+        {
+          "name": "NDVI Velocity Z-Score",
+          "status": "Fail",
+          "signal": "Strong negative velocity z\u2011score indicates declining greenness",
+          "weight": 0.3
+        },
+        {
+          "name": "LSWI Moisture Z-Score",
+          "status": "Pass",
+          "signal": "Positive moisture z\u2011score suggests adequate soil moisture",
+          "weight": 0.25
+        },
+        {
+          "name": "Quadrant Classification",
+          "status": "Fail",
+          "signal": "IV quadrant signals drought collapse",
+          "weight": 0.15
+        },
+        {
+          "name": "Cloud Cover QA",
+          "status": "Pass",
+          "signal": "0% cloud cover ensures data integrity",
+          "weight": 0.1
+        },
+        {
+          "name": "Macro Regime",
+          "status": "Caution",
+          "signal": "La Nina conditions may exacerbate drought stress",
+          "weight": 0.2
+        }
+      ],
+      "generatedAt": "2027-01-01T14:14:10.451354+00:00",
+      "ndviSource": "simulated",
+      "zscoreAvail": true
+    },
+    {
+      "commodity": "Corn",
+      "region": "Iowa US",
+      "sentiment": "Bearish",
+      "confidence": 0.82,
+      "rationale": "Seasonal velocity z\u2011score of \u20132.28 and dominant Quadrant\u202fIV (drought collapse) signal a strong negative trend, despite a modestly positive LSWI z\u2011score. The late\u2011season slowdown and moisture deficit reinforce a bearish outlook.",
+      "peakNdvi": 0.95,
+      "peakLswi": 0.3553,
+      "velZscore": -2.282,
+      "lswiZscore": 0.177,
+      "dominantQuadrant": "IV",
+      "spectralVelocity": "-0.002/16d",
+      "macroRegime": "neutral",
+      "strategy": {
+        "action": "SHORT",
+        "entryZone": "near current price",
+        "stopLoss": "+5% of entry",
+        "takeProfit": "-10% of entry",
+        "riskReward": "2:1"
+      },
+      "featureBlocks": [
+        {
+          "name": "NDVI Velocity Z-Score",
+          "status": "Fail",
+          "signal": "Velocity z\u2011score \u20132.28 indicates below\u2011baseline growth",
+          "weight": 0.3
+        },
+        {
+          "name": "LSWI Moisture Z-Score",
+          "status": "Pass",
+          "signal": "LSWI z\u2011score +0.18 suggests mild moisture, not a stress signal",
+          "weight": 0.25
+        },
+        {
+          "name": "Quadrant Classification",
+          "status": "Fail",
+          "signal": "Quadrant\u202fIV (drought collapse) dominates the season",
+          "weight": 0.15
+        },
+        {
+          "name": "Cloud Cover QA",
+          "status": "Pass",
+          "signal": "0\u202f% cloud cover ensures data integrity",
+          "weight": 0.1
+        },
+        {
+          "name": "Macro Regime",
+          "status": "Pass",
+          "signal": "No strong El\u202fNi\u00f1o/La\u202fNi\u00f1a signals detected",
+          "weight": 0.2
+        }
+      ],
+      "generatedAt": "2027-01-01T14:14:10.451354+00:00",
+      "ndviSource": "simulated",
+      "zscoreAvail": true
+    },
+    {
+      "commodity": "Corn",
+      "region": "Illinois US",
+      "sentiment": "Bearish",
+      "confidence": 0.68,
+      "rationale": "The season\u2019s velocity z\u2011score of \u20132.46 indicates a strong decline in greening relative to the 2000\u20112015 baseline, and the dominant quadrant IV (negative velocity, negative LSWI) signals drought collapse. Combined with a modest positive LSWI z\u2011score, the overall seasonal context points to a bearish outlook for corn futures.",
+      "peakNdvi": 0.9276,
+      "peakLswi": 0.3413,
+      "velZscore": -2.455,
+      "lswiZscore": 0.197,
+      "dominantQuadrant": "IV",
+      "spectralVelocity": "+0.0018/16d",
+      "macroRegime": "neutral",
+      "strategy": {
+        "action": "SHORT",
+        "entryZone": "near current futures price",
+        "stopLoss": "2% below entry",
+        "takeProfit": "4% above entry",
+        "riskReward": "2:1"
+      },
+      "featureBlocks": [
+        {
+          "name": "NDVI Velocity Z-Score",
+          "status": "Fail",
+          "signal": "Velocity z\u2011score \u20132.46 indicates significant negative growth trend",
+          "weight": 0.3
+        },
+        {
+          "name": "LSWI Moisture Z-Score",
+          "status": "Caution",
+          "signal": "LSWI z\u2011score +0.20 suggests slightly above\u2011baseline moisture but quadrant indicates deficit",
+          "weight": 0.25
+        },
+        {
+          "name": "Quadrant Classification",
+          "status": "Fail",
+          "signal": "Dominant quadrant IV signals drought collapse",
+          "weight": 0.15
+        },
+        {
+          "name": "Cloud Cover QA",
+          "status": "Pass",
+          "signal": "Zero cloud cover across all composites",
+          "weight": 0.1
+        },
+        {
+          "name": "Macro Regime",
+          "status": "Pass",
+          "signal": "No clear El Ni\u00f1o/La Ni\u00f1a signal; regime considered neutral",
+          "weight": 0.2
+        }
+      ],
+      "generatedAt": "2027-01-01T14:14:10.451354+00:00",
+      "ndviSource": "simulated",
+      "zscoreAvail": true
+    },
+    {
+      "commodity": "Corn",
+      "region": "Indiana US",
+      "sentiment": "Bearish",
+      "confidence": 0.78,
+      "rationale": "The season\u2019s velocity z\u2011score of \u20132.7 signals markedly slower growth than the 2000\u20112015 baseline, and the dominant quadrant IV (drought collapse) confirms moisture stress. Combined with a modestly positive LSWI z\u2011score, the overall outlook is negative for near\u2011term corn futures.",
+      "peakNdvi": 0.95,
+      "peakLswi": 0.328,
+      "velZscore": -2.715,
+      "lswiZscore": 0.069,
+      "dominantQuadrant": "IV",
+      "spectralVelocity": "-0.004/16d",
+      "macroRegime": "neutral",
+      "strategy": {
+        "action": "SHORT",
+        "entryZone": "current price",
+        "stopLoss": "-5%",
+        "takeProfit": "+10%",
+        "riskReward": "2.0:1"
+      },
+      "featureBlocks": [
+        {
+          "name": "NDVI Velocity Z-Score",
+          "status": "Fail",
+          "signal": "Strong negative velocity indicates below\u2011average growth",
+          "weight": 0.3
+        },
+        {
+          "name": "LSWI Moisture Z-Score",
+          "status": "Pass",
+          "signal": "Slightly positive moisture relative to baseline",
+          "weight": 0.25
+        },
+        {
+          "name": "Quadrant Classification",
+          "status": "Fail",
+          "signal": "Quadrant IV signals drought collapse",
           "weight": 0.15
         },
         {
@@ -333,82 +557,194 @@
         {
           "name": "Macro Regime",
           "status": "Pass",
-          "signal": "Neutral macro regime, no overriding climate signal",
+          "signal": "Neutral climate regime, no overriding macro factor",
           "weight": 0.2
         }
       ],
-      "generatedAt": "2026-12-31T13:53:40.132572+00:00",
-      "ndviSource": "simulated",
-      "zscoreAvail": true
-    },
-    {
-      "commodity": "Soybeans",
-      "region": "Buenos Aires AR",
-      "sentiment": "Bearish",
-      "confidence": 0.85,
-      "rationale": "Velocity z-score of -7.636 indicates a severe growth slowdown, while the dominant quadrant III signals heat senescence despite adequate moisture. The combination of extreme negative velocity and heat stress points to lower yields and a bearish outlook for futures.",
-      "peakNdvi": 0.9421,
-      "peakLswi": 0.3831,
-      "velZscore": -7.636,
-      "lswiZscore": 0.34,
-      "dominantQuadrant": "III",
-      "spectralVelocity": "-0.001/16d",
-      "macroRegime": "Neutral",
-      "strategy": {
-        "action": "SHORT",
-        "entryZone": "near current price",
-        "stopLoss": "+2% of entry",
-        "takeProfit": "-5% of entry",
-        "riskReward": "2.5:1"
-      },
-      "featureBlocks": [
-        {
-          "name": "NDVI Velocity Z-Score",
-          "status": "Fail",
-          "signal": "Severe growth slowdown relative to baseline",
-          "weight": 0.3
-        },
-        {
-          "name": "LSWI Moisture Z-Score",
-          "status": "Pass",
-          "signal": "Moisture within normal range",
-          "weight": 0.25
-        },
-        {
-          "name": "Quadrant Classification",
-          "status": "Fail",
-          "signal": "Heat-induced senescence despite adequate moisture",
-          "weight": 0.15
-        },
-        {
-          "name": "Cloud Cover QA",
-          "status": "Pass",
-          "signal": "Clear imagery, no cloud contamination",
-          "weight": 0.1
-        },
-        {
-          "name": "Macro Regime",
-          "status": "Pass",
-          "signal": "Neutral macro conditions",
-          "weight": 0.2
-        }
-      ],
-      "generatedAt": "2026-12-31T13:53:40.132572+00:00",
+      "generatedAt": "2027-01-01T14:14:10.451354+00:00",
       "ndviSource": "simulated",
       "zscoreAvail": true
     },
     {
       "commodity": "Corn",
-      "region": "Iowa US",
+      "region": "Minnesota US",
       "sentiment": "Bearish",
-      "confidence": 0.6,
-      "rationale": "Velocity z\u2011score of -3.235 indicates a sharp decline in growth relative to the 2000\u20112015 baseline, while the positive LSWI z\u2011score (0.293) shows adequate moisture. The dominant Quadrant III classification (heat senescence) confirms that the negative velocity is driven by heat stress rather than drought, supporting a bearish outlook.",
+      "confidence": 0.68,
+      "rationale": "The season\u2019s velocity z\u2011score of \u20132.56 and dominant Quadrant\u202fIV (negative velocity, negative moisture) signal a drought\u2011collapse scenario, despite a modestly positive LSWI z\u2011score. Early\u2011season growth is followed by a sharp decline in late summer, indicating weakening crop vigor.",
+      "peakNdvi": 0.9355,
+      "peakLswi": 0.3392,
+      "velZscore": -2.558,
+      "lswiZscore": 0.141,
+      "dominantQuadrant": "IV",
+      "spectralVelocity": "-0.003/16d",
+      "macroRegime": "neutral",
+      "strategy": {
+        "action": "SHORT",
+        "entryZone": "near current futures price",
+        "stopLoss": "+5% of entry",
+        "takeProfit": "-10% of entry",
+        "riskReward": "2:1"
+      },
+      "featureBlocks": [
+        {
+          "name": "NDVI Velocity Z-Score",
+          "status": "Fail",
+          "signal": "Strong negative velocity z\u2011score indicates declining greenness",
+          "weight": 0.3
+        },
+        {
+          "name": "LSWI Moisture Z-Score",
+          "status": "Pass",
+          "signal": "Positive moisture z\u2011score suggests some water availability",
+          "weight": 0.25
+        },
+        {
+          "name": "Quadrant Classification",
+          "status": "Fail",
+          "signal": "Dominant Quadrant\u202fIV signals drought collapse",
+          "weight": 0.15
+        },
+        {
+          "name": "Cloud Cover QA",
+          "status": "Pass",
+          "signal": "Zero cloud cover ensures data integrity",
+          "weight": 0.1
+        },
+        {
+          "name": "Macro Regime",
+          "status": "Caution",
+          "signal": "No clear ENSO signal; regime considered neutral",
+          "weight": 0.2
+        }
+      ],
+      "generatedAt": "2027-01-01T14:14:10.451354+00:00",
+      "ndviSource": "simulated",
+      "zscoreAvail": true
+    },
+    {
+      "commodity": "Corn",
+      "region": "Nebraska US",
+      "sentiment": "Bearish",
+      "confidence": 0.62,
+      "rationale": "Velocity z\u2011score of \u20132.26 indicates markedly reduced growth relative to the 2000\u20112015 baseline, and the dominant quadrant IV signals a drought\u2011collapse scenario. Despite a positive moisture z\u2011score, the overall negative velocity trend drives a bearish outlook.",
       "peakNdvi": 0.95,
-      "peakLswi": 0.366,
-      "velZscore": -3.235,
-      "lswiZscore": 0.293,
-      "dominantQuadrant": "III",
-      "spectralVelocity": "+0.23911/16d",
+      "peakLswi": 0.3726,
+      "velZscore": -2.255,
+      "lswiZscore": 0.79,
+      "dominantQuadrant": "IV",
+      "spectralVelocity": "-0.0075/16d",
+      "macroRegime": "Neutral",
+      "strategy": {
+        "action": "SHORT",
+        "entryZone": "Current price \u00b12%",
+        "stopLoss": "+5% of entry",
+        "takeProfit": "-10% of entry",
+        "riskReward": "2:1"
+      },
+      "featureBlocks": [
+        {
+          "name": "NDVI Velocity Z-Score",
+          "status": "Fail",
+          "signal": "Velocity below baseline indicates reduced growth",
+          "weight": 0.3
+        },
+        {
+          "name": "LSWI Moisture Z-Score",
+          "status": "Pass",
+          "signal": "Moisture above baseline",
+          "weight": 0.25
+        },
+        {
+          "name": "Quadrant Classification",
+          "status": "Fail",
+          "signal": "Quadrant IV suggests drought collapse",
+          "weight": 0.15
+        },
+        {
+          "name": "Cloud Cover QA",
+          "status": "Pass",
+          "signal": "No cloud contamination",
+          "weight": 0.1
+        },
+        {
+          "name": "Macro Regime",
+          "status": "Pass",
+          "signal": "Neutral climate regime",
+          "weight": 0.2
+        }
+      ],
+      "generatedAt": "2027-01-01T14:14:10.451354+00:00",
+      "ndviSource": "simulated",
+      "zscoreAvail": true
+    },
+    {
+      "commodity": "Corn",
+      "region": "Ohio US",
+      "sentiment": "Bearish",
+      "confidence": 0.75,
+      "rationale": "Velocity z\u2011score of \u20132.82 and dominant quadrant IV signal a drought\u2011induced collapse; despite a positive moisture z\u2011score, the overall trend is negative growth.",
+      "peakNdvi": 0.9243,
+      "peakLswi": 0.3494,
+      "velZscore": -2.82,
+      "lswiZscore": 0.348,
+      "dominantQuadrant": "IV",
+      "spectralVelocity": "+0.002/16d",
+      "macroRegime": "neutral",
+      "strategy": {
+        "action": "SHORT",
+        "entryZone": "current price",
+        "stopLoss": "2% below entry",
+        "takeProfit": "4% above entry",
+        "riskReward": "2:1"
+      },
+      "featureBlocks": [
+        {
+          "name": "NDVI Velocity Z-Score",
+          "status": "Fail",
+          "signal": "Velocity far below baseline (\u20132.82 SD).",
+          "weight": 0.3
+        },
+        {
+          "name": "LSWI Moisture Z-Score",
+          "status": "Pass",
+          "signal": "Moisture slightly above baseline (+0.35 SD).",
+          "weight": 0.25
+        },
+        {
+          "name": "Quadrant Classification",
+          "status": "Fail",
+          "signal": "Quadrant IV indicates drought collapse.",
+          "weight": 0.15
+        },
+        {
+          "name": "Cloud Cover QA",
+          "status": "Pass",
+          "signal": "No cloud contamination (0%).",
+          "weight": 0.1
+        },
+        {
+          "name": "Macro Regime",
+          "status": "Pass",
+          "signal": "No strong ENSO signal; regime neutral.",
+          "weight": 0.2
+        }
+      ],
+      "generatedAt": "2027-01-01T14:14:10.451354+00:00",
+      "ndviSource": "simulated",
+      "zscoreAvail": true
+    },
+    {
+      "commodity": "Corn",
+      "region": "Mato Grosso BR",
+      "sentiment": "Bearish",
+      "confidence": 0.62,
+      "rationale": "Velocity z\u2011score of \u20132.34 signals a pronounced slowdown in greening relative to the 2000\u20112015 baseline, while the dominant IV quadrant (negative velocity, negative LSWI) confirms a drought\u2011collapse scenario. The modestly positive LSWI z\u2011score (0.09) indicates moisture is only slightly above baseline, but not enough to offset the velocity deficit.",
+      "peakNdvi": 0.95,
+      "peakLswi": 0.3407,
+      "velZscore": -2.339,
+      "lswiZscore": 0.094,
+      "dominantQuadrant": "IV",
+      "spectralVelocity": "+0.25573/16d",
       "macroRegime": "neutral",
       "strategy": {
         "action": "SHORT",
@@ -421,237 +757,69 @@
         {
           "name": "NDVI Velocity Z-Score",
           "status": "Fail",
-          "signal": "Velocity below baseline indicates declining growth",
+          "signal": "Velocity z\u2011score \u20132.34 indicates significant slowdown",
           "weight": 0.3
         },
         {
           "name": "LSWI Moisture Z-Score",
           "status": "Pass",
-          "signal": "Moisture above baseline, no drought",
+          "signal": "LSWI z\u2011score 0.09 slightly above baseline",
           "weight": 0.25
         },
         {
           "name": "Quadrant Classification",
           "status": "Fail",
-          "signal": "Quadrant III indicates heat senescence, negative velocity",
+          "signal": "Dominant IV quadrant signals drought collapse",
           "weight": 0.15
         },
         {
           "name": "Cloud Cover QA",
           "status": "Pass",
-          "signal": "No cloud cover, data quality good",
+          "signal": "0% cloud cover, data quality high",
           "weight": 0.1
         },
         {
           "name": "Macro Regime",
           "status": "Pass",
-          "signal": "No strong ENSO signal detected, regime neutral",
+          "signal": "No strong El Ni\u00f1o/La Ni\u00f1a signal, regime neutral",
           "weight": 0.2
         }
       ],
-      "generatedAt": "2026-12-31T13:53:40.132572+00:00",
+      "generatedAt": "2027-01-01T14:14:10.451354+00:00",
       "ndviSource": "simulated",
       "zscoreAvail": true
     },
     {
       "commodity": "Corn",
-      "region": "Illinois US",
+      "region": "Heilongjiang CN",
       "sentiment": "Bearish",
-      "confidence": 0.6,
-      "rationale": "Velocity z-score of -2.178 and dominant quadrant III indicate heat senescence, signaling a decline in growth. Moisture levels are normal (LSWI z-score 0.119), but the negative velocity outweighs this, leading to a bearish outlook.",
-      "peakNdvi": 0.95,
+      "confidence": 0.82,
+      "rationale": "The season\u2019s velocity z\u2011score of \u20132.33 indicates a strong lag in greening relative to the 2000\u20112015 baseline, and the dominant quadrant IV (\u2013vel/\u2013lswi) signals drought\u2011induced collapse. Combined with a modestly positive LSWI z\u2011score, the overall picture points to a bearish outlook for the upcoming trading cycle.",
+      "peakNdvi": 0.9331,
       "peakLswi": 0.3528,
-      "velZscore": -2.178,
-      "lswiZscore": 0.119,
-      "dominantQuadrant": "III",
-      "spectralVelocity": "-0.0018/16d",
+      "velZscore": -2.327,
+      "lswiZscore": 0.124,
+      "dominantQuadrant": "IV",
+      "spectralVelocity": "+0.249/16d",
       "macroRegime": "neutral",
       "strategy": {
         "action": "SHORT",
         "entryZone": "near current price",
-        "stopLoss": "5% above entry",
-        "takeProfit": "10% below entry",
+        "stopLoss": "+5% of entry",
+        "takeProfit": "\u201310% of entry",
         "riskReward": "2:1"
       },
       "featureBlocks": [
         {
           "name": "NDVI Velocity Z-Score",
           "status": "Fail",
-          "signal": "Velocity z-score -2.178 indicates significant decline relative to baseline",
+          "signal": "Strong negative velocity z\u2011score indicates delayed greening",
           "weight": 0.3
         },
         {
           "name": "LSWI Moisture Z-Score",
           "status": "Pass",
-          "signal": "LSWI z-score 0.119 within normal range",
-          "weight": 0.25
-        },
-        {
-          "name": "Quadrant Classification",
-          "status": "Fail",
-          "signal": "Dominant quadrant III indicates heat senescence",
-          "weight": 0.15
-        },
-        {
-          "name": "Cloud Cover QA",
-          "status": "Pass",
-          "signal": "Zero cloud cover across composites",
-          "weight": 0.1
-        },
-        {
-          "name": "Macro Regime",
-          "status": "Pass",
-          "signal": "Macro regime neutral",
-          "weight": 0.2
-        }
-      ],
-      "generatedAt": "2026-12-31T13:53:40.132572+00:00",
-      "ndviSource": "simulated",
-      "zscoreAvail": true
-    },
-    {
-      "commodity": "Corn",
-      "region": "Indiana US",
-      "sentiment": "Bearish",
-      "confidence": 0.78,
-      "rationale": "Velocity z\u2011score of \u20132.82 signals a sharp slowdown in greening, while the dominant quadrant IV points to a drought\u2011collapse scenario. Combined with a modest positive LSWI z\u2011score, the seasonal context suggests a bearish outlook for corn futures.",
-      "peakNdvi": 0.95,
-      "peakLswi": 0.3349,
-      "velZscore": -2.816,
-      "lswiZscore": 0.079,
-      "dominantQuadrant": "IV",
-      "spectralVelocity": "+0.269/16d",
-      "macroRegime": "Neutral",
-      "strategy": {
-        "action": "SHORT",
-        "entryZone": "near current price",
-        "stopLoss": "5% above entry",
-        "takeProfit": "10% below entry",
-        "riskReward": "2:1"
-      },
-      "featureBlocks": [
-        {
-          "name": "NDVI Velocity Z-Score",
-          "status": "Fail",
-          "signal": "Velocity z\u2011score \u20132.816 indicates a strong negative trend",
-          "weight": 0.3
-        },
-        {
-          "name": "LSWI Moisture Z-Score",
-          "status": "Pass",
-          "signal": "LSWI z\u2011score +0.079 suggests adequate moisture",
-          "weight": 0.25
-        },
-        {
-          "name": "Quadrant Classification",
-          "status": "Fail",
-          "signal": "Dominant quadrant IV indicates drought collapse",
-          "weight": 0.15
-        },
-        {
-          "name": "Cloud Cover QA",
-          "status": "Pass",
-          "signal": "0% cloud cover ensures data integrity",
-          "weight": 0.1
-        },
-        {
-          "name": "Macro Regime",
-          "status": "Pass",
-          "signal": "Neutral macro regime, no overriding climate bias",
-          "weight": 0.2
-        }
-      ],
-      "generatedAt": "2026-12-31T13:53:40.132572+00:00",
-      "ndviSource": "simulated",
-      "zscoreAvail": true
-    },
-    {
-      "commodity": "Corn",
-      "region": "Minnesota US",
-      "sentiment": "Bearish",
-      "confidence": 0.7,
-      "rationale": "Seasonal velocity z\u2011score of \u20132.76 and dominant Quadrant\u202fIV (\u2013vel/\u2013lswi) signal a strong drought\u2011collapse trend, outweighing the near\u2011normal LSWI z\u2011score and high peak NDVI.",
-      "peakNdvi": 0.95,
-      "peakLswi": 0.3396,
-      "velZscore": -2.757,
-      "lswiZscore": -0.068,
-      "dominantQuadrant": "IV",
-      "spectralVelocity": "0.25764/16d",
-      "macroRegime": "neutral",
-      "strategy": {
-        "action": "SHORT",
-        "entryZone": "near current price",
-        "stopLoss": "+1%",
-        "takeProfit": "\u20133%",
-        "riskReward": "3:1"
-      },
-      "featureBlocks": [
-        {
-          "name": "NDVI Velocity Z-Score",
-          "status": "Fail",
-          "signal": "Velocity below baseline, indicating reduced growth",
-          "weight": 0.3
-        },
-        {
-          "name": "LSWI Moisture Z-Score",
-          "status": "Pass",
-          "signal": "Moisture within normal range",
-          "weight": 0.25
-        },
-        {
-          "name": "Quadrant Classification",
-          "status": "Fail",
-          "signal": "Quadrant\u202fIV signals drought stress",
-          "weight": 0.15
-        },
-        {
-          "name": "Cloud Cover QA",
-          "status": "Pass",
-          "signal": "No cloud contamination",
-          "weight": 0.1
-        },
-        {
-          "name": "Macro Regime",
-          "status": "Caution",
-          "signal": "Macro regime uncertain; no clear El\u202fNi\u00f1o/La\u202fNi\u00f1a",
-          "weight": 0.2
-        }
-      ],
-      "generatedAt": "2026-12-31T13:53:40.132572+00:00",
-      "ndviSource": "simulated",
-      "zscoreAvail": true
-    },
-    {
-      "commodity": "Corn",
-      "region": "Nebraska US",
-      "sentiment": "Bearish",
-      "confidence": 0.65,
-      "rationale": "The season velocity z\u2011score of \u20132.70 signals a sharp decline in growth rate relative to the 2000\u20112015 baseline, while the dominant quadrant IV (\u2013vel/\u2013lswi) indicates a drought\u2011collapse scenario. Combined with a modestly positive moisture z\u2011score (0.24) and the late\u2011season velocity drop, the outlook is bearish.",
-      "peakNdvi": 0.9267,
-      "peakLswi": 0.3446,
-      "velZscore": -2.697,
-      "lswiZscore": 0.242,
-      "dominantQuadrant": "IV",
-      "spectralVelocity": "+0.009/16d",
-      "macroRegime": "El Nino drought stress",
-      "strategy": {
-        "action": "SHORT",
-        "entryZone": "basis 0.5\u20130.7",
-        "stopLoss": "0.2 above entry",
-        "takeProfit": "0.4 below entry",
-        "riskReward": "2.4:1"
-      },
-      "featureBlocks": [
-        {
-          "name": "NDVI Velocity Z-Score",
-          "status": "Fail",
-          "signal": "Velocity z\u2011score far below baseline, indicating rapid growth decline",
-          "weight": 0.3
-        },
-        {
-          "name": "LSWI Moisture Z-Score",
-          "status": "Pass",
-          "signal": "Slightly above\u2011baseline moisture, not a primary concern",
+          "signal": "Mildly positive moisture z\u2011score, not a major concern",
           "weight": 0.25
         },
         {
@@ -663,32 +831,256 @@
         {
           "name": "Cloud Cover QA",
           "status": "Pass",
-          "signal": "0% cloud cover ensures data integrity",
+          "signal": "Zero cloud cover, data quality high",
+          "weight": 0.1
+        },
+        {
+          "name": "Macro Regime",
+          "status": "Pass",
+          "signal": "No strong El Ni\u00f1o/La Ni\u00f1a influence detected",
+          "weight": 0.2
+        }
+      ],
+      "generatedAt": "2027-01-01T14:14:10.451354+00:00",
+      "ndviSource": "simulated",
+      "zscoreAvail": true
+    },
+    {
+      "commodity": "Wheat",
+      "region": "Kansas US",
+      "sentiment": "Bearish",
+      "confidence": 0.88,
+      "rationale": "Seasonal velocity z\u2011score of \u20132.08 and LSWI z\u2011score of \u20134.22 place the crop in Quadrant\u202fIV, indicating a drought\u2011collapse scenario. The late\u2011season decline in velocity and persistent negative moisture signal a likely yield shortfall.",
+      "peakNdvi": 0.8502,
+      "peakLswi": 0.2142,
+      "velZscore": -2.084,
+      "lswiZscore": -4.221,
+      "dominantQuadrant": "IV",
+      "spectralVelocity": "0.22774/16d",
+      "macroRegime": "El\u202fNino drought stress",
+      "strategy": {
+        "action": "SHORT",
+        "entryZone": "Near current futures price",
+        "stopLoss": "+5% of entry",
+        "takeProfit": "\u201315% of entry",
+        "riskReward": "3:1"
+      },
+      "featureBlocks": [
+        {
+          "name": "NDVI Velocity Z-Score",
+          "status": "Fail",
+          "signal": "Velocity below baseline (\u20132.08 SD) indicating reduced greening",
+          "weight": 0.3
+        },
+        {
+          "name": "LSWI Moisture Z-Score",
+          "status": "Fail",
+          "signal": "Severe moisture deficit (\u20134.22 SD)",
+          "weight": 0.25
+        },
+        {
+          "name": "Quadrant Classification",
+          "status": "Fail",
+          "signal": "Quadrant\u202fIV (drought collapse)",
+          "weight": 0.15
+        },
+        {
+          "name": "Cloud Cover QA",
+          "status": "Pass",
+          "signal": "0\u202f% cloud cover, data quality high",
           "weight": 0.1
         },
         {
           "name": "Macro Regime",
           "status": "Caution",
-          "signal": "El Nino conditions may exacerbate drought stress",
+          "signal": "Current climate suggests El\u202fNino\u2011related drought stress",
           "weight": 0.2
         }
       ],
-      "generatedAt": "2026-12-31T13:53:40.132572+00:00",
+      "generatedAt": "2027-01-01T14:14:10.451354+00:00",
       "ndviSource": "simulated",
       "zscoreAvail": true
     },
     {
-      "commodity": "Corn",
-      "region": "Ohio US",
+      "commodity": "Wheat",
+      "region": "Oklahoma US",
       "sentiment": "Bearish",
-      "confidence": 0.68,
-      "rationale": "The season velocity z\u2011score of \u20132.609 signals a strong decline in greenness relative to the 2000\u20112015 baseline, while the positive LSWI z\u2011score of 0.632 indicates adequate moisture. Dominant quadrant III (\u2013velocity, +LSWI) points to heat\u2011induced senescence during the critical grain\u2011fill period, suggesting a likely yield shortfall.",
-      "peakNdvi": 0.95,
-      "peakLswi": 0.3619,
-      "velZscore": -2.609,
-      "lswiZscore": 0.632,
-      "dominantQuadrant": "III",
-      "spectralVelocity": "+0.26407/16d",
+      "confidence": 0.28,
+      "rationale": "Velocity z\u2011score of \u20132.32 and LSWI z\u2011score of \u20134.12 place the crop in quadrant\u202fIV, indicating drought collapse and a strong negative growth trend. The late\u2011season velocity drop to \u20130.00081/16\u202fd confirms the decline in greenness, supporting a bearish outlook.",
+      "peakNdvi": 0.8312,
+      "peakLswi": 0.19,
+      "velZscore": -2.321,
+      "lswiZscore": -4.123,
+      "dominantQuadrant": "IV",
+      "spectralVelocity": "-0.00081/16d",
+      "macroRegime": "neutral",
+      "strategy": {
+        "action": "SHORT",
+        "entryZone": "current market price",
+        "stopLoss": "+5% of entry",
+        "takeProfit": "-10% of entry",
+        "riskReward": "2:1"
+      },
+      "featureBlocks": [
+        {
+          "name": "NDVI Velocity Z-Score",
+          "status": "Fail",
+          "signal": "Strong negative velocity trend (\u20132.32 SD)",
+          "weight": 0.3
+        },
+        {
+          "name": "LSWI Moisture Z-Score",
+          "status": "Fail",
+          "signal": "Severe moisture deficit (\u20134.12 SD)",
+          "weight": 0.25
+        },
+        {
+          "name": "Quadrant Classification",
+          "status": "Fail",
+          "signal": "Quadrant\u202fIV indicates drought collapse",
+          "weight": 0.15
+        },
+        {
+          "name": "Cloud Cover QA",
+          "status": "Pass",
+          "signal": "Zero cloud cover, data quality high",
+          "weight": 0.1
+        },
+        {
+          "name": "Macro Regime",
+          "status": "Pass",
+          "signal": "No strong El\u202fNi\u00f1o/La\u202fNi\u00f1a signals detected",
+          "weight": 0.2
+        }
+      ],
+      "generatedAt": "2027-01-01T14:14:10.451354+00:00",
+      "ndviSource": "simulated",
+      "zscoreAvail": true
+    },
+    {
+      "commodity": "Wheat",
+      "region": "Colorado US",
+      "sentiment": "Bearish",
+      "confidence": 0.85,
+      "rationale": "Velocity z\u2011score of -2.374 and LSWI z\u2011score of -3.811 place the crop in quadrant IV (drought collapse), indicating a pronounced decline in greenness and moisture. The seasonal trend shows peak NDVI in May followed by a sharp drop, confirming a bearish outlook.",
+      "peakNdvi": 0.8237,
+      "peakLswi": 0.2159,
+      "velZscore": -2.374,
+      "lswiZscore": -3.811,
+      "dominantQuadrant": "IV",
+      "spectralVelocity": "-0.006/16d",
+      "macroRegime": "Neutral",
+      "strategy": {
+        "action": "SHORT",
+        "entryZone": "Current market price",
+        "stopLoss": "+5%",
+        "takeProfit": "-10%",
+        "riskReward": "2:1"
+      },
+      "featureBlocks": [
+        {
+          "name": "NDVI Velocity Z-Score",
+          "status": "Fail",
+          "signal": "Strong negative velocity z\u2011score indicates declining greenness",
+          "weight": 0.3
+        },
+        {
+          "name": "LSWI Moisture Z-Score",
+          "status": "Fail",
+          "signal": "Strong negative moisture z\u2011score signals drought stress",
+          "weight": 0.25
+        },
+        {
+          "name": "Quadrant Classification",
+          "status": "Fail",
+          "signal": "Quadrant IV confirms drought collapse scenario",
+          "weight": 0.15
+        },
+        {
+          "name": "Cloud Cover QA",
+          "status": "Pass",
+          "signal": "Zero cloud cover ensures data reliability",
+          "weight": 0.1
+        },
+        {
+          "name": "Macro Regime",
+          "status": "Caution",
+          "signal": "No clear ENSO signal; regime considered neutral",
+          "weight": 0.2
+        }
+      ],
+      "generatedAt": "2027-01-01T14:14:10.451354+00:00",
+      "ndviSource": "simulated",
+      "zscoreAvail": true
+    },
+    {
+      "commodity": "Wheat",
+      "region": "Rostov RU",
+      "sentiment": "Bearish",
+      "confidence": 0.82,
+      "rationale": "The season\u2019s velocity z\u2011score of \u20131.49 and the LSWI z\u2011score of \u20133.36 place the region firmly in quadrant\u202fIV, indicating drought collapse and poor moisture. The late\u2011season peak NDVI of 0.81 is below historical norms, confirming a stressed crop.",
+      "peakNdvi": 0.8097,
+      "peakLswi": 0.2138,
+      "velZscore": -1.486,
+      "lswiZscore": -3.36,
+      "dominantQuadrant": "IV",
+      "spectralVelocity": "+0.21648/16d",
+      "macroRegime": "El\u202fNino drought stress",
+      "strategy": {
+        "action": "SHORT",
+        "entryZone": "near current price",
+        "stopLoss": "+2%",
+        "takeProfit": "\u20134%",
+        "riskReward": "2:1"
+      },
+      "featureBlocks": [
+        {
+          "name": "NDVI Velocity Z-Score",
+          "status": "Fail",
+          "signal": "Negative velocity z\u2011score indicates below\u2011average growth rate",
+          "weight": 0.3
+        },
+        {
+          "name": "LSWI Moisture Z-Score",
+          "status": "Fail",
+          "signal": "Strongly negative moisture z\u2011score signals severe drought",
+          "weight": 0.25
+        },
+        {
+          "name": "Quadrant Classification",
+          "status": "Fail",
+          "signal": "Quadrant\u202fIV confirms drought collapse scenario",
+          "weight": 0.15
+        },
+        {
+          "name": "Cloud Cover QA",
+          "status": "Pass",
+          "signal": "Zero cloud cover ensures data integrity",
+          "weight": 0.1
+        },
+        {
+          "name": "Macro Regime",
+          "status": "Pass",
+          "signal": "Macro climate aligns with El\u202fNino drought conditions",
+          "weight": 0.2
+        }
+      ],
+      "generatedAt": "2027-01-01T14:14:10.451354+00:00",
+      "ndviSource": "simulated",
+      "zscoreAvail": true
+    },
+    {
+      "commodity": "Wheat",
+      "region": "Saskatchewan CA",
+      "sentiment": "Bearish",
+      "confidence": 0.32,
+      "rationale": "The season\u2019s velocity z\u2011score of \u20131.64 and LSWI z\u2011score of \u20133.88 place the crop firmly in Quadrant\u202fIV, indicating drought collapse and below\u2011average moisture. The late\u2011season peak NDVI is high, but the rapid velocity decline and negative moisture signal a likely yield shortfall.",
+      "peakNdvi": 0.8505,
+      "peakLswi": 0.1973,
+      "velZscore": -1.636,
+      "lswiZscore": -3.884,
+      "dominantQuadrant": "IV",
+      "spectralVelocity": "+0.201/16d",
       "macroRegime": "neutral",
       "strategy": {
         "action": "SHORT",
@@ -701,243 +1093,19 @@
         {
           "name": "NDVI Velocity Z-Score",
           "status": "Fail",
-          "signal": "Strong negative velocity indicates declining greenness and potential yield loss",
-          "weight": 0.3
-        },
-        {
-          "name": "LSWI Moisture Z-Score",
-          "status": "Pass",
-          "signal": "Positive moisture z\u2011score suggests adequate water, mitigating drought risk",
-          "weight": 0.25
-        },
-        {
-          "name": "Quadrant Classification",
-          "status": "Fail",
-          "signal": "Quadrant III (heat senescence) signals heat stress during grain fill",
-          "weight": 0.15
-        },
-        {
-          "name": "Cloud Cover QA",
-          "status": "Pass",
-          "signal": "Zero cloud cover ensures high data quality",
-          "weight": 0.1
-        },
-        {
-          "name": "Macro Regime",
-          "status": "Pass",
-          "signal": "No major macro climate anomalies detected",
-          "weight": 0.2
-        }
-      ],
-      "generatedAt": "2026-12-31T13:53:40.132572+00:00",
-      "ndviSource": "simulated",
-      "zscoreAvail": true
-    },
-    {
-      "commodity": "Corn",
-      "region": "Mato Grosso BR",
-      "sentiment": "Bearish",
-      "confidence": 0.55,
-      "rationale": "Velocity z\u2011score of \u20132.013 indicates growth below baseline, while the positive LSWI z\u2011score (+0.911) shows above\u2011normal moisture. The heat\u2011senescence quadrant (III) signals early senescence, supporting a bearish outlook.",
-      "peakNdvi": 0.95,
-      "peakLswi": 0.3793,
-      "velZscore": -2.013,
-      "lswiZscore": 0.911,
-      "dominantQuadrant": "III",
-      "spectralVelocity": "+0.23954/16d",
-      "macroRegime": "Neutral",
-      "strategy": {
-        "action": "SHORT",
-        "entryZone": "near current price",
-        "stopLoss": "+5% of entry",
-        "takeProfit": "\u201310% of entry",
-        "riskReward": "2:1"
-      },
-      "featureBlocks": [
-        {
-          "name": "NDVI Velocity Z-Score",
-          "status": "Fail",
-          "signal": "Velocity z-score \u20132.013 indicates below\u2011baseline growth",
-          "weight": 0.3
-        },
-        {
-          "name": "LSWI Moisture Z-Score",
-          "status": "Pass",
-          "signal": "LSWI z-score +0.911 indicates above\u2011baseline moisture",
-          "weight": 0.25
-        },
-        {
-          "name": "Quadrant Classification",
-          "status": "Fail",
-          "signal": "Quadrant III (heat senescence) signals early senescence",
-          "weight": 0.15
-        },
-        {
-          "name": "Cloud Cover QA",
-          "status": "Pass",
-          "signal": "0% cloud cover \u2013 data quality assured",
-          "weight": 0.1
-        },
-        {
-          "name": "Macro Regime",
-          "status": "Pass",
-          "signal": "No clear macro regime \u2013 assume neutral",
-          "weight": 0.2
-        }
-      ],
-      "generatedAt": "2026-12-31T13:53:40.132572+00:00",
-      "ndviSource": "simulated",
-      "zscoreAvail": true
-    },
-    {
-      "commodity": "Corn",
-      "region": "Heilongjiang CN",
-      "sentiment": "Bearish",
-      "confidence": 0.68,
-      "rationale": "Velocity z\u2011score of \u20132.59 and a dominant Quadrant\u202fIV (drought collapse) signal a pronounced decline in growth relative to the 2000\u20112015 baseline, indicating a bearish outlook for the 2026 season.",
-      "peakNdvi": 0.9499,
-      "peakLswi": 0.3299,
-      "velZscore": -2.59,
-      "lswiZscore": -0.21,
-      "dominantQuadrant": "IV",
-      "spectralVelocity": "+0.2475/16d",
-      "macroRegime": "neutral",
-      "strategy": {
-        "action": "SHORT",
-        "entryZone": "current futures price",
-        "stopLoss": "2% below entry",
-        "takeProfit": "4% above entry",
-        "riskReward": "2:1"
-      },
-      "featureBlocks": [
-        {
-          "name": "NDVI Velocity Z-Score",
-          "status": "Fail",
-          "signal": "Strong negative velocity z\u2011score indicates below\u2011baseline greening",
-          "weight": 0.3
-        },
-        {
-          "name": "LSWI Moisture Z-Score",
-          "status": "Caution",
-          "signal": "Slightly negative moisture z\u2011score, moderate drought stress",
-          "weight": 0.25
-        },
-        {
-          "name": "Quadrant Classification",
-          "status": "Fail",
-          "signal": "Quadrant\u202fIV confirms drought collapse scenario",
-          "weight": 0.15
-        },
-        {
-          "name": "Cloud Cover QA",
-          "status": "Pass",
-          "signal": "0% cloud cover, data quality high",
-          "weight": 0.1
-        },
-        {
-          "name": "Macro Regime",
-          "status": "Pass",
-          "signal": "No strong ENSO signal, regime neutral",
-          "weight": 0.2
-        }
-      ],
-      "generatedAt": "2026-12-31T13:53:40.132572+00:00",
-      "ndviSource": "simulated",
-      "zscoreAvail": true
-    },
-    {
-      "commodity": "Wheat",
-      "region": "Kansas US",
-      "sentiment": "Bearish",
-      "confidence": 0.85,
-      "rationale": "Velocity z\u2011score of -2.54 and LSWI z\u2011score of -3.91 place the season firmly in Quadrant IV, indicating drought collapse and below\u2011baseline growth. The late\u2011season decline in NDVI and negative velocity trend reinforce a bearish outlook.",
-      "peakNdvi": 0.8637,
-      "peakLswi": 0.2271,
-      "velZscore": -2.54,
-      "lswiZscore": -3.908,
-      "dominantQuadrant": "IV",
-      "spectralVelocity": "0.22252/16d",
-      "macroRegime": "neutral",
-      "strategy": {
-        "action": "SHORT",
-        "entryZone": "near current basis",
-        "stopLoss": "2% above entry",
-        "takeProfit": "5% below entry",
-        "riskReward": "2.5:1"
-      },
-      "featureBlocks": [
-        {
-          "name": "NDVI Velocity Z-Score",
-          "status": "Fail",
-          "signal": "Strong negative velocity z\u2011score indicates below\u2011baseline growth",
+          "signal": "Strong negative velocity trend",
           "weight": 0.3
         },
         {
           "name": "LSWI Moisture Z-Score",
           "status": "Fail",
-          "signal": "Strong negative moisture z\u2011score indicates drought stress",
+          "signal": "Significant moisture deficit",
           "weight": 0.25
         },
         {
           "name": "Quadrant Classification",
           "status": "Fail",
-          "signal": "Quadrant IV indicates drought collapse",
-          "weight": 0.15
-        },
-        {
-          "name": "Cloud Cover QA",
-          "status": "Pass",
-          "signal": "Zero cloud cover ensures data quality",
-          "weight": 0.1
-        },
-        {
-          "name": "Macro Regime",
-          "status": "Pass",
-          "signal": "No clear macro regime signal",
-          "weight": 0.2
-        }
-      ],
-      "generatedAt": "2026-12-31T13:53:40.132572+00:00",
-      "ndviSource": "simulated",
-      "zscoreAvail": true
-    },
-    {
-      "commodity": "Wheat",
-      "region": "Oklahoma US",
-      "sentiment": "Bearish",
-      "confidence": 0.65,
-      "rationale": "Velocity z\u2011score of \u20131.706 and LSWI z\u2011score of \u20133.865 place the crop in quadrant\u202fIV, indicating drought\u2011induced collapse. The rapid decline in NDVI after May and negative velocity thereafter reinforce a bearish outlook.",
-      "peakNdvi": 0.8536,
-      "peakLswi": 0.2114,
-      "velZscore": -1.706,
-      "lswiZscore": -3.865,
-      "dominantQuadrant": "IV",
-      "spectralVelocity": "+0.22175/16d",
-      "macroRegime": "neutral",
-      "strategy": {
-        "action": "SHORT",
-        "entryZone": "current price",
-        "stopLoss": "10% below entry",
-        "takeProfit": "20% above entry",
-        "riskReward": "2:1"
-      },
-      "featureBlocks": [
-        {
-          "name": "NDVI Velocity Z-Score",
-          "status": "Fail",
-          "signal": "Velocity below baseline (\u20131.706) indicating reduced growth",
-          "weight": 0.3
-        },
-        {
-          "name": "LSWI Moisture Z-Score",
-          "status": "Fail",
-          "signal": "LSWI below baseline (\u20133.865) indicating moisture deficit",
-          "weight": 0.25
-        },
-        {
-          "name": "Quadrant Classification",
-          "status": "Fail",
-          "signal": "Quadrant\u202fIV (\u2013vel/\u2013lswi) signals drought collapse",
+          "signal": "Quadrant\u202fIV \u2013 drought collapse",
           "weight": 0.15
         },
         {
@@ -949,179 +1117,11 @@
         {
           "name": "Macro Regime",
           "status": "Pass",
-          "signal": "Neutral climate regime, no overriding ENSO signal",
+          "signal": "No clear El\u202fNi\u00f1o/La\u202fNi\u00f1a signal, regime neutral",
           "weight": 0.2
         }
       ],
-      "generatedAt": "2026-12-31T13:53:40.132572+00:00",
-      "ndviSource": "simulated",
-      "zscoreAvail": true
-    },
-    {
-      "commodity": "Wheat",
-      "region": "Colorado US",
-      "sentiment": "Bearish",
-      "confidence": 0.42,
-      "rationale": "Seasonal velocity z\u2011score of \u20131.58 and LSWI z\u2011score of \u20133.77 place the crop in quadrant IV (negative velocity, negative moisture), indicating a drought\u2011collapse scenario. The late\u2011spring peak followed by a sharp velocity decline signals a weakening crop, supporting a bearish outlook.",
-      "peakNdvi": 0.8578,
-      "peakLswi": 0.228,
-      "velZscore": -1.581,
-      "lswiZscore": -3.769,
-      "dominantQuadrant": "IV",
-      "spectralVelocity": "+0.23697/16d",
-      "macroRegime": "Neutral",
-      "strategy": {
-        "action": "SHORT",
-        "entryZone": "Current futures price",
-        "stopLoss": "+5% of entry",
-        "takeProfit": "\u201310% of entry",
-        "riskReward": "2:1"
-      },
-      "featureBlocks": [
-        {
-          "name": "NDVI Velocity Z-Score",
-          "status": "Fail",
-          "signal": "Velocity z\u2011score below \u20131.5, indicating below\u2011average growth rate",
-          "weight": 0.3
-        },
-        {
-          "name": "LSWI Moisture Z-Score",
-          "status": "Fail",
-          "signal": "LSWI z\u2011score below \u20133, indicating severe moisture deficit",
-          "weight": 0.25
-        },
-        {
-          "name": "Quadrant Classification",
-          "status": "Fail",
-          "signal": "Quadrant IV (drought collapse) dominates the season",
-          "weight": 0.15
-        },
-        {
-          "name": "Cloud Cover QA",
-          "status": "Pass",
-          "signal": "0% cloud cover across all composites",
-          "weight": 0.1
-        },
-        {
-          "name": "Macro Regime",
-          "status": "Pass",
-          "signal": "No strong El Ni\u00f1o/La Ni\u00f1a signal detected",
-          "weight": 0.2
-        }
-      ],
-      "generatedAt": "2026-12-31T13:53:40.132572+00:00",
-      "ndviSource": "simulated",
-      "zscoreAvail": true
-    },
-    {
-      "commodity": "Wheat",
-      "region": "Rostov RU",
-      "sentiment": "Bearish",
-      "confidence": 0.28,
-      "rationale": "Velocity z\u2011score of \u20132.139 and LSWI z\u2011score of \u20133.626 place the region firmly in quadrant\u202fIV, indicating drought collapse during the growing season. The negative spectral velocity trend and low moisture signal a likely yield shortfall.",
-      "peakNdvi": 0.8606,
-      "peakLswi": 0.2352,
-      "velZscore": -2.139,
-      "lswiZscore": -3.626,
-      "dominantQuadrant": "IV",
-      "spectralVelocity": "+0.23683/16d",
-      "macroRegime": "El\u202fNino drought stress",
-      "strategy": {
-        "action": "SHORT",
-        "entryZone": "near current futures price",
-        "stopLoss": "+5% of entry",
-        "takeProfit": "-10% of entry",
-        "riskReward": "2:1"
-      },
-      "featureBlocks": [
-        {
-          "name": "NDVI Velocity Z-Score",
-          "status": "Fail",
-          "signal": "Strong negative trend, below baseline",
-          "weight": 0.3
-        },
-        {
-          "name": "LSWI Moisture Z-Score",
-          "status": "Fail",
-          "signal": "Severe moisture deficit",
-          "weight": 0.25
-        },
-        {
-          "name": "Quadrant Classification",
-          "status": "Fail",
-          "signal": "Quadrant\u202fIV indicates collapse",
-          "weight": 0.15
-        },
-        {
-          "name": "Cloud Cover QA",
-          "status": "Pass",
-          "signal": "Zero cloud cover, data quality high",
-          "weight": 0.1
-        },
-        {
-          "name": "Macro Regime",
-          "status": "Caution",
-          "signal": "El\u202fNino conditions likely to exacerbate drought",
-          "weight": 0.2
-        }
-      ],
-      "generatedAt": "2026-12-31T13:53:40.132572+00:00",
-      "ndviSource": "simulated",
-      "zscoreAvail": true
-    },
-    {
-      "commodity": "Wheat",
-      "region": "Saskatchewan CA",
-      "sentiment": "Bearish",
-      "confidence": 0.68,
-      "rationale": "Velocity z\u2011score of -1.63 and LSWI z\u2011score of -4.07 place the crop in quadrant IV, indicating drought collapse and slower growth relative to the 2000\u20112015 baseline.",
-      "peakNdvi": 0.8442,
-      "peakLswi": 0.1952,
-      "velZscore": -1.634,
-      "lswiZscore": -4.073,
-      "dominantQuadrant": "IV",
-      "spectralVelocity": "+0.0002/16d",
-      "macroRegime": "neutral",
-      "strategy": {
-        "action": "SHORT",
-        "entryZone": "current price",
-        "stopLoss": "+0.20",
-        "takeProfit": "-0.20",
-        "riskReward": "1:1"
-      },
-      "featureBlocks": [
-        {
-          "name": "NDVI Velocity Z-Score",
-          "status": "Fail",
-          "signal": "Velocity below baseline (z\u2011score -1.63)",
-          "weight": 0.3
-        },
-        {
-          "name": "LSWI Moisture Z-Score",
-          "status": "Fail",
-          "signal": "Low moisture (z\u2011score -4.07)",
-          "weight": 0.25
-        },
-        {
-          "name": "Quadrant Classification",
-          "status": "Fail",
-          "signal": "Quadrant IV (drought collapse)",
-          "weight": 0.15
-        },
-        {
-          "name": "Cloud Cover QA",
-          "status": "Pass",
-          "signal": "0% cloud cover",
-          "weight": 0.1
-        },
-        {
-          "name": "Macro Regime",
-          "status": "Pass",
-          "signal": "Neutral climate regime",
-          "weight": 0.2
-        }
-      ],
-      "generatedAt": "2026-12-31T13:53:40.132572+00:00",
+      "generatedAt": "2027-01-01T14:14:10.451354+00:00",
       "ndviSource": "simulated",
       "zscoreAvail": true
     },
@@ -1129,33 +1129,33 @@
       "commodity": "Wheat",
       "region": "Grand Est FR",
       "sentiment": "Bearish",
-      "confidence": 0.82,
-      "rationale": "Velocity z\u2011score of -1.62 and LSWI z\u2011score of -3.94 place the crop in quadrant IV, indicating drought collapse and a strong negative growth trend for the season.",
-      "peakNdvi": 0.8352,
-      "peakLswi": 0.2021,
-      "velZscore": -1.623,
-      "lswiZscore": -3.941,
+      "confidence": 0.32,
+      "rationale": "Velocity z\u2011score of -1.99 and LSWI z\u2011score of -3.85 place the crop in quadrant IV, indicating drought collapse and below\u2011average growth. The late\u2011spring peak NDVI is modest and the velocity has already turned negative by June, signalling a likely decline in yield.",
+      "peakNdvi": 0.8419,
+      "peakLswi": 0.2183,
+      "velZscore": -1.993,
+      "lswiZscore": -3.85,
       "dominantQuadrant": "IV",
-      "spectralVelocity": "+0.21698/16d",
+      "spectralVelocity": "+0.20985/16d",
       "macroRegime": "neutral",
       "strategy": {
         "action": "SHORT",
-        "entryZone": "near current futures price",
-        "stopLoss": "+2% of entry",
-        "takeProfit": "-4% of entry",
+        "entryZone": "current price",
+        "stopLoss": "+5%",
+        "takeProfit": "-10%",
         "riskReward": "2:1"
       },
       "featureBlocks": [
         {
           "name": "NDVI Velocity Z-Score",
           "status": "Fail",
-          "signal": "Strong negative velocity trend",
+          "signal": "Velocity below baseline, negative trend",
           "weight": 0.3
         },
         {
           "name": "LSWI Moisture Z-Score",
           "status": "Fail",
-          "signal": "Severe moisture deficit",
+          "signal": "Moisture deficit, negative z\u2011score",
           "weight": 0.25
         },
         {
@@ -1167,17 +1167,17 @@
         {
           "name": "Cloud Cover QA",
           "status": "Pass",
-          "signal": "0% cloud cover, high data quality",
+          "signal": "Zero cloud cover, data quality high",
           "weight": 0.1
         },
         {
           "name": "Macro Regime",
           "status": "Pass",
-          "signal": "No adverse macro signals detected",
+          "signal": "No strong ENSO signal, regime neutral",
           "weight": 0.2
         }
       ],
-      "generatedAt": "2026-12-31T13:53:40.132572+00:00",
+      "generatedAt": "2027-01-01T14:14:10.451354+00:00",
       "ndviSource": "simulated",
       "zscoreAvail": true
     },
@@ -1185,55 +1185,55 @@
       "commodity": "Sugar",
       "region": "Sao Paulo BR",
       "sentiment": "Bullish",
-      "confidence": 0.85,
-      "rationale": "The season\u2019s velocity z\u2011score of 8.668 signals a strong greenup, while the moderate LSWI z\u2011score of 1.161 indicates adequate moisture. Dominant quadrant II (+vel/-lswi) suggests early stress but continued growth, supporting a bullish outlook.",
-      "peakNdvi": 0.874,
-      "peakLswi": 0.4818,
-      "velZscore": 8.668,
-      "lswiZscore": 1.161,
+      "confidence": 0.75,
+      "rationale": "The velocity z\u2011score of 8.50 and a dominant Quadrant II (+vel, \u2013lswi) signal a strong greenup under moisture stress, yet the peak NDVI of 0.8853 indicates robust canopy development. Combined with a positive LSWI z\u2011score, the outlook supports a bullish stance.",
+      "peakNdvi": 0.8853,
+      "peakLswi": 0.4921,
+      "velZscore": 8.496,
+      "lswiZscore": 1.246,
       "dominantQuadrant": "II",
-      "spectralVelocity": "+0.22832/16d",
+      "spectralVelocity": "+0.23343/16d",
       "macroRegime": "neutral",
       "strategy": {
         "action": "LONG",
-        "entryZone": "basis 0.00-0.05",
-        "stopLoss": "basis 0.02 below entry",
-        "takeProfit": "basis 0.10 above entry",
-        "riskReward": "2.5:1"
+        "entryZone": "current price",
+        "stopLoss": "-5%",
+        "takeProfit": "+15%",
+        "riskReward": "3:1"
       },
       "featureBlocks": [
         {
           "name": "NDVI Velocity Z-Score",
           "status": "Pass",
-          "signal": "Strong positive velocity z\u2011score indicates robust greenup",
+          "signal": "High positive velocity z\u2011score indicates strong growth momentum",
           "weight": 0.3
         },
         {
           "name": "LSWI Moisture Z-Score",
           "status": "Pass",
-          "signal": "Moderate positive moisture z\u2011score suggests adequate moisture",
+          "signal": "Positive moisture z\u2011score suggests adequate water availability",
           "weight": 0.25
         },
         {
           "name": "Quadrant Classification",
-          "status": "Pass",
-          "signal": "Quadrant II aligns with positive velocity, indicating early stress but growth",
+          "status": "Caution",
+          "signal": "Quadrant II indicates stress greenup; monitor for potential yield impact",
           "weight": 0.15
         },
         {
           "name": "Cloud Cover QA",
           "status": "Pass",
-          "signal": "Zero cloud cover ensures data integrity",
+          "signal": "Zero cloud cover ensures data reliability",
           "weight": 0.1
         },
         {
           "name": "Macro Regime",
           "status": "Pass",
-          "signal": "No evidence of extreme regime; neutral climate context",
+          "signal": "Neutral climate regime reduces external risk factors",
           "weight": 0.2
         }
       ],
-      "generatedAt": "2026-12-31T13:53:40.132572+00:00",
+      "generatedAt": "2027-01-01T14:14:10.451354+00:00",
       "ndviSource": "simulated",
       "zscoreAvail": true
     },
@@ -1241,18 +1241,18 @@
       "commodity": "Sugar",
       "region": "Uttar Pradesh IN",
       "sentiment": "Bullish",
-      "confidence": 0.75,
-      "rationale": "High velocity z\u2011score (8.35) and peak NDVI (0.8916) indicate robust greenup, yet quadrant II (+vel/-lswi) signals moisture stress during the growth phase, warranting a bullish stance with caution.",
-      "peakNdvi": 0.8916,
-      "peakLswi": 0.5237,
-      "velZscore": 8.352,
-      "lswiZscore": 1.062,
+      "confidence": 0.78,
+      "rationale": "The season velocity z\u2011score of 8.57 and a positive LSWI z\u2011score of 1.31 indicate strong growth and above\u2011baseline moisture, while the dominant Quadrant\u202fII classification signals a stress\u2011greenup scenario that is still favorable for yield. Combined, these metrics point to a bullish outlook for the upcoming season.",
+      "peakNdvi": 0.8922,
+      "peakLswi": 0.5385,
+      "velZscore": 8.57,
+      "lswiZscore": 1.307,
       "dominantQuadrant": "II",
-      "spectralVelocity": "+0.2158/16d",
+      "spectralVelocity": "+0.208/16d",
       "macroRegime": "neutral",
       "strategy": {
         "action": "LONG",
-        "entryZone": "current price",
+        "entryZone": "near current price",
         "stopLoss": "5% below entry",
         "takeProfit": "15% above entry",
         "riskReward": "3:1"
@@ -1261,110 +1261,54 @@
         {
           "name": "NDVI Velocity Z-Score",
           "status": "Pass",
-          "signal": "Strong positive velocity z-score indicates robust growth",
+          "signal": "Strong positive velocity indicates robust growth",
           "weight": 0.3
         },
         {
           "name": "LSWI Moisture Z-Score",
-          "status": "Caution",
-          "signal": "Moderate positive moisture z-score but negative LSWI suggests moisture stress during greenup",
+          "status": "Pass",
+          "signal": "Moisture above baseline supports yield",
           "weight": 0.25
         },
         {
           "name": "Quadrant Classification",
           "status": "Caution",
-          "signal": "Quadrant II (+vel/-lswi) indicates positive velocity but negative LSWI, implying moisture stress",
+          "signal": "Quadrant\u202fII suggests potential stress despite growth",
           "weight": 0.15
         },
         {
           "name": "Cloud Cover QA",
           "status": "Pass",
-          "signal": "Zero cloud cover ensures data integrity",
+          "signal": "Zero cloud cover ensures data reliability",
           "weight": 0.1
         },
         {
           "name": "Macro Regime",
           "status": "Pass",
-          "signal": "Neutral macro regime supports stable market conditions",
+          "signal": "Neutral climate regime reduces risk of extreme weather",
           "weight": 0.2
         }
       ],
-      "generatedAt": "2026-12-31T13:53:40.132572+00:00",
+      "generatedAt": "2027-01-01T14:14:10.451354+00:00",
       "ndviSource": "simulated",
       "zscoreAvail": true
     },
     {
       "commodity": "Cotton",
       "region": "Texas US",
-      "sentiment": "Neutral",
+      "sentiment": "Bearish",
       "confidence": 0.62,
-      "rationale": "The velocity z\u2011score of +3.92 signals robust growth, yet the LSWI z\u2011score of \u20133.51 indicates a moisture deficit. Quadrant\u202fII (stress greenup) suggests early vigor but potential late\u2011season yield risk, leading to a cautious neutral outlook.",
-      "peakNdvi": 0.7587,
-      "peakLswi": 0.1686,
-      "velZscore": 3.923,
-      "lswiZscore": -3.512,
+      "rationale": "The season velocity z\u2011score of +4.53 indicates unusually rapid greening, yet the LSWI z\u2011score of \u20133.39 places the crop in Quadrant\u202fII (positive velocity, negative moisture), signalling a dry greenup that will likely constrain yield.  The early\u2011season rapid rise followed by a moisture deficit suggests a short\u2011term bearish outlook for cotton futures.",
+      "peakNdvi": 0.7857,
+      "peakLswi": 0.1773,
+      "velZscore": 4.529,
+      "lswiZscore": -3.394,
       "dominantQuadrant": "II",
-      "spectralVelocity": "+0.18263/16d",
+      "spectralVelocity": "+0.195/16d",
       "macroRegime": "Neutral",
       "strategy": {
-        "action": "NEUTRAL",
-        "entryZone": "Current price \u00b10.5%",
-        "stopLoss": "2% below entry",
-        "takeProfit": "4% above entry",
-        "riskReward": "2:1"
-      },
-      "featureBlocks": [
-        {
-          "name": "NDVI Velocity Z-Score",
-          "status": "Pass",
-          "signal": "High positive velocity indicates strong growth",
-          "weight": 0.3
-        },
-        {
-          "name": "LSWI Moisture Z-Score",
-          "status": "Fail",
-          "signal": "Negative z\u2011score signals moisture deficit relative to baseline",
-          "weight": 0.25
-        },
-        {
-          "name": "Quadrant Classification",
-          "status": "Caution",
-          "signal": "Quadrant\u202fII indicates stress greenup \u2013 early vigor but potential late\u2011season stress",
-          "weight": 0.15
-        },
-        {
-          "name": "Cloud Cover QA",
-          "status": "Pass",
-          "signal": "Zero cloud cover ensures data quality",
-          "weight": 0.1
-        },
-        {
-          "name": "Macro Regime",
-          "status": "Caution",
-          "signal": "No strong ENSO signal; climate conditions neutral",
-          "weight": 0.2
-        }
-      ],
-      "generatedAt": "2026-12-31T13:53:40.132572+00:00",
-      "ndviSource": "simulated",
-      "zscoreAvail": true
-    },
-    {
-      "commodity": "Cotton",
-      "region": "Xinjiang CN",
-      "sentiment": "Bullish",
-      "confidence": 0.85,
-      "rationale": "The season\u2019s velocity z\u2011score of +5.029 signals robust greenup, while the negative LSWI z\u2011score of \u20133.103 places the crop in Quadrant\u202fII, indicating moisture stress but continued growth.  The high velocity outweighs the moisture deficit, suggesting a bullish outlook.",
-      "peakNdvi": 0.8082,
-      "peakLswi": 0.1788,
-      "velZscore": 5.029,
-      "lswiZscore": -3.103,
-      "dominantQuadrant": "II",
-      "spectralVelocity": "+0.21449/16d",
-      "macroRegime": "neutral",
-      "strategy": {
-        "action": "LONG",
-        "entryZone": "current basis",
+        "action": "SHORT",
+        "entryZone": "Current price \u00b12%",
         "stopLoss": "5% below entry",
         "takeProfit": "10% above entry",
         "riskReward": "2:1"
@@ -1373,35 +1317,91 @@
         {
           "name": "NDVI Velocity Z-Score",
           "status": "Pass",
-          "signal": "Strong positive velocity (+5.029) indicates vigorous growth",
+          "signal": "Strong positive velocity (+4.53\u03c3)",
           "weight": 0.3
         },
         {
           "name": "LSWI Moisture Z-Score",
-          "status": "Caution",
-          "signal": "Negative moisture z\u2011score (\u20133.103) signals drought stress",
+          "status": "Fail",
+          "signal": "Significant moisture deficit (\u20133.39\u03c3)",
           "weight": 0.25
         },
         {
           "name": "Quadrant Classification",
-          "status": "Pass",
-          "signal": "Quadrant\u202fII (+vel, \u2013lswi) confirms stress\u2011greenup scenario",
+          "status": "Caution",
+          "signal": "Quadrant\u202fII indicates stress greenup",
           "weight": 0.15
         },
         {
           "name": "Cloud Cover QA",
           "status": "Pass",
-          "signal": "0% cloud cover ensures data integrity",
+          "signal": "0% cloud cover, data quality high",
           "weight": 0.1
         },
         {
           "name": "Macro Regime",
-          "status": "Pass",
-          "signal": "Neutral climate regime, no overriding bias",
+          "status": "Caution",
+          "signal": "No clear ENSO signal, neutral climate",
           "weight": 0.2
         }
       ],
-      "generatedAt": "2026-12-31T13:53:40.132572+00:00",
+      "generatedAt": "2027-01-01T14:14:10.451354+00:00",
+      "ndviSource": "simulated",
+      "zscoreAvail": true
+    },
+    {
+      "commodity": "Cotton",
+      "region": "Xinjiang CN",
+      "sentiment": "Neutral",
+      "confidence": 0.55,
+      "rationale": "The season\u2019s velocity z\u2011score of +5.18 indicates rapid growth above the 2000\u20112015 baseline, while the negative LSWI z\u2011score of \u20133.10 signals moisture stress. The dominant quadrant II (+velocity, \u2013LSWI) confirms a stress\u2011greenup pattern, suggesting growth but potential yield risk. Overall, the data support a cautious neutral stance.",
+      "peakNdvi": 0.8046,
+      "peakLswi": 0.1736,
+      "velZscore": 5.176,
+      "lswiZscore": -3.102,
+      "dominantQuadrant": "II",
+      "spectralVelocity": "+0.19029/16d",
+      "macroRegime": "El Nino drought stress",
+      "strategy": {
+        "action": "NEUTRAL",
+        "entryZone": "basis or near current price",
+        "stopLoss": "-5%",
+        "takeProfit": "+10%",
+        "riskReward": "2:1"
+      },
+      "featureBlocks": [
+        {
+          "name": "NDVI Velocity Z-Score",
+          "status": "Pass",
+          "signal": "Strong positive velocity (+5.18) indicates above\u2011baseline growth",
+          "weight": 0.3
+        },
+        {
+          "name": "LSWI Moisture Z-Score",
+          "status": "Caution",
+          "signal": "Negative moisture z\u2011score (\u20133.10) signals potential drought stress",
+          "weight": 0.25
+        },
+        {
+          "name": "Quadrant Classification",
+          "status": "Pass",
+          "signal": "Quadrant II (+vel, \u2013lswi) confirms stress\u2011greenup pattern",
+          "weight": 0.15
+        },
+        {
+          "name": "Cloud Cover QA",
+          "status": "Pass",
+          "signal": "Zero cloud cover ensures data reliability",
+          "weight": 0.1
+        },
+        {
+          "name": "Macro Regime",
+          "status": "Caution",
+          "signal": "El Nino conditions may exacerbate moisture deficit",
+          "weight": 0.2
+        }
+      ],
+      "generatedAt": "2027-01-01T14:14:10.451354+00:00",
       "ndviSource": "simulated",
       "zscoreAvail": true
     }
