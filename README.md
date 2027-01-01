@@ -1,3 +1,9 @@
+> [!WARNING]
+> **Correction, 1 January 2027.** This repository is retired. Its NDVI data was simulated, not
+> measured by satellite, although it was labelled Sentinel-2. Every signal, crop newsletter,
+> podcast script and correlation built on it should be disregarded. Prices and remote sensing
+> news were real. Work continues in [rmkenv/quantag](https://github.com/rmkenv/quantag).
+
 # QuantAgri — Spectral Velocity Engine
 
 > Agricultural futures intelligence powered by **Ollama Cloud** (qwen2.5), **Planetary Computer** (Sentinel-2), and **GitHub Actions**.
